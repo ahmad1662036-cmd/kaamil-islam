@@ -1,55 +1,61 @@
+
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>کامل اسلام | Kamil Islam | KamilIslam Islamic Library</title>
-    <meta name="description" content="کامل اسلام (Kamil Islam - KamilIslam Islamic Library): آڈیو کلام، نعت، منقبت اور علماء کرام کے ویڈیو بیانات کی مرکزی لائبریری۔">
-    <meta name="keywords" content="کامل اسلام, Kamil Islam, KamilIslam Islamic Library, اسلامی بیانات, خواجہ محمد شفیع چشتی, محبوب فرید چشتی, مفتی محمد فضل احمد چشتی">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کامل اسلام | Kamil Islam</title>
+  <meta name="description" content="کامل اسلام آڈیو اور ویڈیو بیانات کی اسلامی لائبریری">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>کامل اسلام</h1>
-        <p class="subtitle">KamilIslam Islamic Library</p>
-        <p class="tagline">آڈیو کلام اور علماء کرام کے ویڈیو بیانات کا مرکز</p>
-    </header>
+<header class="site-header">
+  <h1>کامل اسلام</h1>
+  <p>KamilIslam Islamic Library</p>
+  <p>آڈیو بیانات شریف اور علماء کرام کے ویڈیو بیانات کا مرکز</p>
+</header>
 
-    <main id="app">
-        <!-- مرکزی صفحہ: آڈیو اور ویڈیو کے دو حصے -->
-        <section id="home-section" class="grid-container">
-            <div class="main-card" onclick="showVideoSection()">
-                <div class="icon">🎥</div>
-                <h2>ویڈیو لائبریری</h2>
-                <p>علماء کرام و مشائخ عظام کے خطابات اور یوٹیوب پلے لسٹس</p>
-                <button class="btn">ویڈیو سیکشن کھولیں</button>
-            </div>
+<main id="app">
 
-            <a href="https://fikrehaq.github.io" class="main-card link-card">
-                <div class="icon">🎧</div>
-                <h2>آڈیو لائبریری</h2>
-                <p>مکمل آڈیو کلام، نعت، منقبت اور بیانات سماعت فرمائیں</p>
-                <span class="btn">آڈیو سیکشن کھولیں</span>
-            </a>
-        </section>
+  <section id="home-section" class="grid-container">
+    <div class="main-card" onclick="showVideoSection()">
+      <div class="card-icon">🎥</div>
+      <h2>ویڈیو لائبریری</h2>
+      <p>علماء کرام و مشائخ عظام کے خطابات اور یوٹیوب پلے لسٹس</p>
+      <button class="btn">ویڈیو سیکشن کھولیں</button>
+    </div>
 
-        <!-- ویڈیو سیکشن (علماء کی فہرست اور ان کی پلے لسٹس) -->
-        <section id="video-section" class="hidden">
-            <div class="section-header">
-                <button class="back-btn" onclick="showHome()">← واپس مرکزی صفحہ</button>
-                <h2>مشائخ عظام و علماء کرام</h2>
-            </div>
-            <div id="scholars-list" class="scholars-container">
-                <!-- یہاں data.json سے علماء کے نام اور لنکس خود بخود آئیں گے -->
-            </div>
-        </section>
-    </main>
+    <a href="https://fikrehaq.github.io" class="main-card">
+      <div class="card-icon">🎧</div>
+      <h2>آڈیو لائبریری</h2>
+      <p>آڈیو بیانات شریف، نعت، منقبت اور کلام سماعت فرمائیں</p>
+      <span class="btn">آڈیو سیکشن کھولیں</span>
+    </a>
+  </section>
 
-    <footer>
-        <p>جملہ حقوق محفوظ ہیں © 2026 — کامل اسلام (Kamil Islam)</p>
-    </footer>
+  <section id="video-section" class="hidden">
+    <div class="section-header">
+      <button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
+      <h2>مشائخ عظام و علماء کرام</h2>
+    </div>
+    <div id="scholars-list" class="scholars-container"></div>
+  </section>
 
-    <script src="app.js"></script>
+  <section id="scholar-videos-section" class="hidden">
+    <div class="section-header">
+      <button class="back-btn" onclick="showVideoSection()">واپس علماء کی فہرست</button>
+      <h2 id="selected-scholar-name"></h2>
+    </div>
+    <div id="scholar-videos-list" class="scholars-container"></div>
+  </section>
+
+</main>
+
+<footer>
+  <p>جملہ حقوق محفوظ ہیں © 2026 — کامل اسلام</p>
+</footer>
+
+<script src="app.js"></script>
 </body>
 </html>
