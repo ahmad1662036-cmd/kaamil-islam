@@ -2,36 +2,269 @@
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>کامل اسلام | Kamil Islam</title>
-  <meta name="description" content="کامل اسلام آڈیو اور ویڈیو بیانات کی اسلامی لائبریری">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کامل اسلام | مرکزِ فیضانِ اسلام</title>
+<meta name="description" content="کامل اسلام، مرکز فیضان اسلام، آڈیو بیانات اور علماء کرام کے ویڈیو خطابات">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  text-align: center;
+  color: #26352d;
+  background: #f5f4ed;
+}
+
+.site-header {
+  color: white;
+  padding: 35px 15px 28px;
+  background: linear-gradient(140deg, #043c2e, #08704e, #043c2e);
+  border-bottom: 5px solid #c5a45a;
+}
+
+.site-header h1 {
+  margin: 0;
+  color: #f1d99b;
+  font-size: 38px;
+}
+
+.english-title {
+  direction: ltr;
+  letter-spacing: 3px;
+  font-size: 20px;
+  margin: 9px 0;
+}
+
+.site-name {
+  color: #f1d99b;
+  font-size: 23px;
+  margin: 15px 0 8px;
+}
+
+.tagline {
+  line-height: 2;
+  font-size: 15px;
+  margin: 8px 0 0;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 22px 15px;
+}
+
+.quran-mahal {
+  display: block;
+  text-decoration: none;
+  color: white;
+  margin: 5px 0 25px;
+  padding: 35px 15px;
+  border: 3px solid #c5a45a;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #07533e, #0b7552);
+  box-shadow: 0 5px 15px #0002;
+}
+
+.quran-mahal .icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.quran-mahal h2 {
+  color: #f3d99c;
+  margin: 8px 0;
+  font-size: 26px;
+}
+
+.quran-mahal p {
+  margin: 8px 0;
+  line-height: 1.9;
+}
+
+.photo-note {
+  display: inline-block;
+  color: #fff2cd;
+  border: 1px dashed #e6cb8d;
+  padding: 9px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.main-card {
+  display: block;
+  padding: 28px 16px;
+  background: white;
+  color: #075b43;
+  text-decoration: none;
+  border: 2px solid #dfd2ad;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px #0001;
+  cursor: pointer;
+  font: inherit;
+  transition: 0.2s;
+}
+
+.main-card:hover {
+  transform: translateY(-4px);
+  border-color: #b18a36;
+}
+
+.main-card .icon {
+  font-size: 42px;
+}
+
+.main-card h2 {
+  margin: 12px 0;
+  color: #075b43;
+}
+
+.main-card p {
+  line-height: 1.9;
+  color: #555;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 22px;
+  color: white;
+  background: #075b43;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.video-card .btn {
+  background: #a47a2c;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.section-header {
+  margin: 20px 0;
+  line-height: 2;
+}
+
+.section-header h2 {
+  color: #075b43;
+}
+
+.back-btn {
+  padding: 11px 22px;
+  color: white;
+  background: #075b43;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.scholars-container {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.scholar-card {
+  background: white;
+  border: 1px solid #dfd2ad;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: right;
+  box-shadow: 0 3px 10px #0001;
+}
+
+.scholar-card h3 {
+  color: #075b43;
+  line-height: 2;
+  margin-top: 0;
+}
+
+.scholar-card a {
+  color: #075b43;
+  font-weight: bold;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+
+.empty-note {
+  line-height: 2;
+  color: #777;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 23px 12px;
+  background: #043c2e;
+  color: #f1d99b;
+  line-height: 2;
+  border-top: 4px solid #c5a45a;
+}
+
+@media(max-width: 500px) {
+  .site-header h1 {
+    font-size: 31px;
+  }
+  .site-name {
+    font-size: 20px;
+  }
+  main {
+    padding: 17px 12px;
+  }
+}
+</style>
 </head>
+
 <body>
 
 <header class="site-header">
   <h1>کامل اسلام</h1>
-  <p>KamilIslam Islamic Library</p>
-  <p>آڈیو بیانات شریف اور علماء کرام کے ویڈیو بیانات کا مرکز</p>
+  <div class="english-title">KAMIL ISLAM</div>
+  <div class="site-name">مرکزِ فیضانِ اسلام</div>
+  <p class="tagline">قرآن و سنت کے علمی، روحانی اور اصلاحی پیغامات کا مرکز</p>
 </header>
 
 <main id="app">
 
+  <a href="#" class="quran-mahal" onclick="return false;">
+    <div class="icon">🕌</div>
+    <h2>قرآن محل شریف</h2>
+    <h3>آستانہ عالیہ فریدآباد شریف</h3>
+    <p>علم و فیضان کا روحانی مرکز</p>
+    <div class="photo-note">آستانہ شریف کی اصل تصویر یہاں شامل کی جائے گی</div>
+  </a>
+
   <section id="home-section" class="grid-container">
-    <div class="main-card" onclick="showVideoSection()">
-      <div class="card-icon">🎥</div>
-      <h2>ویڈیو لائبریری</h2>
+
+    <div class="main-card video-card" onclick="showVideoSection()">
+      <div class="icon">🎥</div>
+      <h2>ویڈیو بیانات</h2>
       <p>علماء کرام و مشائخ عظام کے خطابات اور یوٹیوب پلے لسٹس</p>
       <button class="btn">ویڈیو سیکشن کھولیں</button>
     </div>
 
     <a href="https://fikrehaq.github.io" class="main-card">
-      <div class="card-icon">🎧</div>
-      <h2>آڈیو لائبریری</h2>
-      <p>آڈیو بیانات شریف، نعت، منقبت اور کلام سماعت فرمائیں</p>
+      <div class="icon">🎧</div>
+      <h2>آڈیو بیانات شریف</h2>
+      <p>آڈیو بیانات، نعت، منقبت اور کلام سماعت فرمائیں</p>
       <span class="btn">آڈیو سیکشن کھولیں</span>
     </a>
+
   </section>
 
   <section id="video-section" class="hidden">
@@ -53,9 +286,12 @@
 </main>
 
 <footer>
-  <p>جملہ حقوق محفوظ ہیں © 2026 — کامل اسلام</p>
+  <strong>کامل اسلام — مرکزِ فیضانِ اسلام</strong>
+  <br>
+  جملہ حقوق محفوظ ہیں © 2026
 </footer>
 
 <script src="app.js"></script>
+
 </body>
 </html>
