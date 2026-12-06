@@ -5,7 +5,6 @@
 
 body {
   margin: 0;
-  padding: 0;
   font-family: Arial, sans-serif;
   background: #f5f7f5;
   color: #222;
@@ -25,7 +24,7 @@ body {
 }
 
 .site-header p {
-  margin: 0;
+  margin: 8px 0;
   font-size: 17px;
 }
 
@@ -33,10 +32,6 @@ main {
   max-width: 1000px;
   margin: auto;
   padding: 25px 15px;
-}
-
-.home-section > h2 {
-  color: #075b43;
 }
 
 .grid-container {
@@ -76,6 +71,16 @@ main {
 .main-card p {
   color: #555;
   line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  background: #075b43;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-size: 16px;
 }
 
 .hidden {
@@ -122,15 +127,12 @@ main {
 }
 
 .scholar-card a {
+  display: inline-block;
   color: #075b43;
   font-weight: bold;
   line-height: 2;
   overflow-wrap: anywhere;
-}
-
-.playlist-links {
-  padding-right: 22px;
-  line-height: 2;
+  padding: 10px;
 }
 
 .empty-note {
