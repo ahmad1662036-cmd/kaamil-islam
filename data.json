@@ -2,30 +2,26 @@
 {
   "scholars": [
     {
-      "id": 1,
-      "name": "پیر طریقت رہبر شریعت قطب الوجود حضور قبلہ خواجہ محمد شفیع چشتی گولڑوی رحمۃ اللّٰہ علیہ",
+      "name": "پیر طریقت رہبر شریعت قطب الوجود حضور قبلہ خواجہ محمد شفیع چشتی گولڑوی رحمۃ اللہ علیہ",
       "playlists": [],
       "videos": []
     },
     {
-      "id": 2,
       "name": "پیر طریقت رہبر شریعت حضور قبلہ محبوب فرید چشتی مدظلہ الاقدس",
       "playlists": [],
       "videos": []
     },
     {
-      "id": 3,
       "name": "مفکر اسلام امام الغیرت مفتی اعظم حضور قبلہ مفتی محمد فضل احمد چشتی گولڑوی مد ظلہ العالی",
       "playlists": [],
       "videos": []
     },
     {
-      "id": 4,
       "name": "حضرت علامہ مولانا قاری جاوید احمد چشتی صاحب",
       "playlists": [
         {
-          "title": "تمام بیانات کی یوٹیوب پلے لسٹ",
-          "url": https://youtube.com/playlist?list=PLHjIlrt7xDfKneOxElFIrqmB69kOEVYyG&si=rXvKZluxDaZilOfC"
+          "title": "مولانا قاری جاوید احمد چشتی صاحب کے تمام ویڈیو بیانات",
+          "url": "https://youtube.com/playlist?list=PLHjIlrt7xDfKneOxElFIrqmB69kOEVYyG&si=rXvKZluxDaZilOfC"
         }
       ],
       "videos": []
