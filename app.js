@@ -1,9 +1,8 @@
 
 function hideAllSections() {
-  ["home-section", "video-section", "scholar-videos-section"].forEach(id => {
-    const section = document.getElementById(id);
-    if (section) section.classList.add("hidden");
-  });
+  document.getElementById("home-section").classList.add("hidden");
+  document.getElementById("video-section").classList.add("hidden");
+  document.getElementById("scholar-videos-section").classList.add("hidden");
 }
 
 function showHome() {
@@ -11,45 +10,38 @@ function showHome() {
   document.getElementById("home-section").classList.remove("hidden");
 }
 
-function showVideoSection() {
+async function showVideoSection() {
   hideAllSections();
   document.getElementById("video-section").classList.remove("hidden");
-  loadScholars();
+  await loadScholars();
 }
 
 function showScholars() {
-  hideAllSections();
-  document.getElementById("video-section").classList.remove("hidden");
+  showVideoSection();
 }
 
 async function loadScholars() {
   const container = document.getElementById("scholars-list");
-
-  if (!container) {
-    console.error("scholars-list نہیں ملا۔");
-    return;
-  }
-
-  container.textContent = "علماء کرام کی فہرست لوڈ ہو رہی ہے...";
+  container.innerHTML = "علماء کرام کی فہرست لوڈ ہو رہی ہے...";
 
   try {
-    const response = await fetch("./data.json?v=2", {
+    const response = await fetch("./data.json?v=" + Date.now(), {
       cache: "no-store"
     });
 
     if (!response.ok) {
-      throw new Error("ڈیٹا فائل نہیں ملی: " + response.status);
+      throw new Error("data.json لوڈ نہیں ہوئی");
     }
 
     const data = await response.json();
 
-    if (!Array.isArray(data.scholars)) {
-      throw new Error("علماء کی فہرست درست نہیں ہے۔");
+    if (!data.scholars || !Array.isArray(data.scholars)) {
+      throw new Error("علماء کی فہرست درست نہیں");
     }
 
     container.innerHTML = "";
 
-    data.scholars.forEach(scholar => {
+    data.scholars.forEach(function(scholar) {
       const card = document.createElement("div");
       card.className = "scholar-card";
 
@@ -57,11 +49,10 @@ async function loadScholars() {
       heading.textContent = scholar.name;
 
       const button = document.createElement("button");
-      button.type = "button";
       button.className = "back-btn";
       button.textContent = "بیانات دیکھیں";
 
-      button.addEventListener("click", () => {
+      button.addEventListener("click", function() {
         showScholarVideos(scholar);
       });
 
@@ -71,13 +62,13 @@ async function loadScholars() {
     });
 
     if (data.scholars.length === 0) {
-      container.textContent = "علماء کے نام جلد شامل کیے جائیں گے۔";
+      container.textContent = "فہرست جلد شامل کی جائے گی۔";
     }
 
   } catch (error) {
     console.error(error);
     container.textContent =
-      "فہرست لوڈ نہیں ہو سکی۔ وجہ: " + error.message;
+      "فہرست لوڈ نہیں ہو سکی۔ صفحہ دوبارہ کھولیں۔";
   }
 }
 
@@ -93,7 +84,7 @@ function showScholarVideos(scholar) {
   const playlists = scholar.playlists || [];
   const videos = scholar.videos || [];
 
-  playlists.forEach(item => {
+  playlists.forEach(function(item) {
     addVideoLink(
       container,
       item.title || "یوٹیوب پلے لسٹ دیکھیں",
@@ -101,7 +92,7 @@ function showScholarVideos(scholar) {
     );
   });
 
-  videos.forEach(item => {
+  videos.forEach(function(item) {
     addVideoLink(
       container,
       item.title || "ویڈیو دیکھیں",
@@ -134,7 +125,6 @@ function addVideoLink(container, title, url) {
 }
 
 const yearElement = document.getElementById("year");
-
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
