@@ -16,10 +16,6 @@ async function showVideoSection() {
   await loadScholars();
 }
 
-function showScholars() {
-  showVideoSection();
-}
-
 async function loadScholars() {
   const container = document.getElementById("scholars-list");
   container.innerHTML = "علماء کرام کی فہرست لوڈ ہو رہی ہے...";
@@ -30,13 +26,13 @@ async function loadScholars() {
     });
 
     if (!response.ok) {
-      throw new Error("data.json لوڈ نہیں ہوئی");
+      throw new Error("Data file not found");
     }
 
     const data = await response.json();
 
-    if (!data.scholars || !Array.isArray(data.scholars)) {
-      throw new Error("علماء کی فہرست درست نہیں");
+    if (!Array.isArray(data.scholars)) {
+      throw new Error("Scholars list is missing");
     }
 
     container.innerHTML = "";
@@ -61,14 +57,9 @@ async function loadScholars() {
       container.appendChild(card);
     });
 
-    if (data.scholars.length === 0) {
-      container.textContent = "فہرست جلد شامل کی جائے گی۔";
-    }
-
   } catch (error) {
     console.error(error);
-    container.textContent =
-      "فہرست لوڈ نہیں ہو سکی۔ صفحہ دوبارہ کھولیں۔";
+    container.textContent = "علماء کی فہرست لوڈ نہیں ہو سکی۔ دوبارہ کوشش کریں۔";
   }
 }
 
@@ -85,25 +76,17 @@ function showScholarVideos(scholar) {
   const videos = scholar.videos || [];
 
   playlists.forEach(function(item) {
-    addVideoLink(
-      container,
-      item.title || "یوٹیوب پلے لسٹ دیکھیں",
-      item.url
-    );
+    addVideoLink(container, item.title || "یوٹیوب پلے لسٹ دیکھیں", item.url);
   });
 
   videos.forEach(function(item) {
-    addVideoLink(
-      container,
-      item.title || "ویڈیو دیکھیں",
-      item.url
-    );
+    addVideoLink(container, item.title || "ویڈیو دیکھیں", item.url);
   });
 
   if (playlists.length === 0 && videos.length === 0) {
     const note = document.createElement("p");
     note.className = "empty-note";
-    note.textContent = "اس عالم دین کے بیانات کے لنکس جلد شامل کیے جائیں گے۔";
+    note.textContent = "اس عالم دین کے بیانات جلد شامل کیے جائیں گے۔";
     container.appendChild(note);
   }
 }
@@ -122,9 +105,4 @@ function addVideoLink(container, title, url) {
 
   card.appendChild(link);
   container.appendChild(card);
-}
-
-const yearElement = document.getElementById("year");
-if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
 }
