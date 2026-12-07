@@ -7,6 +7,10 @@
 <title>کامل اسلام | مرکزِ فیضانِ اسلام</title>
 <meta name="description" content="کامل اسلام، مرکز فیضان اسلام، آڈیو بیانات اور علماء کرام کے ویڈیو خطابات">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
 * {
   box-sizing: border-box;
@@ -14,41 +18,49 @@
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: 'Noto Nastaliq Urdu', serif;
   direction: rtl;
   text-align: center;
-  color: #26352d;
-  background: #f5f4ed;
+  color: #fff;
+  background: #170b16;
+  line-height: 2.1;
+}
+
+button {
+  font-family: inherit;
 }
 
 .site-header {
   color: white;
   padding: 35px 15px 28px;
-  background: linear-gradient(140deg, #043c2e, #08704e, #043c2e);
-  border-bottom: 5px solid #c5a45a;
+  background: linear-gradient(140deg, #31051f, #650b43, #31051f);
+  border-bottom: 5px solid #e8b94e;
+  box-shadow: 0 5px 20px #0008;
 }
 
 .site-header h1 {
   margin: 0;
-  color: #f1d99b;
+  color: #ffe6a0;
   font-size: 38px;
+  text-shadow: 0 2px 8px #000;
 }
 
 .english-title {
   direction: ltr;
   letter-spacing: 3px;
+  font-family: Arial, sans-serif;
   font-size: 20px;
   margin: 9px 0;
 }
 
 .site-name {
-  color: #f1d99b;
+  color: #ffdf91;
   font-size: 23px;
   margin: 15px 0 8px;
 }
 
 .tagline {
-  line-height: 2;
+  line-height: 2.2;
   font-size: 15px;
   margin: 8px 0 0;
 }
@@ -59,43 +71,43 @@ main {
   padding: 22px 15px;
 }
 
+/* آستانہ شریف کی اصل تصویر */
+
 .quran-mahal {
   display: block;
   text-decoration: none;
   color: white;
-  margin: 5px 0 25px;
-  padding: 35px 15px;
-  border: 3px solid #c5a45a;
+  margin: 5px 0 30px;
+  padding: 25px 15px;
+  border: 2px solid #e9bd5c;
   border-radius: 18px;
-  background: linear-gradient(145deg, #07533e, #0b7552);
-  box-shadow: 0 5px 15px #0002;
+  background: linear-gradient(145deg, #350b28, #65103f, #350b28);
+  box-shadow: 0 0 22px #d6a63c55;
 }
 
-.quran-mahal .icon {
-  font-size: 48px;
-  margin-bottom: 10px;
+.astana-image {
+  display: block;
+  width: min(100%, 310px);
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  margin: 0 auto 15px;
+  border-radius: 12px;
 }
 
 .quran-mahal h2 {
-  color: #f3d99c;
+  color: #ffe3a0;
   margin: 8px 0;
   font-size: 26px;
+  text-shadow: 0 2px 5px #000;
 }
 
 .quran-mahal p {
   margin: 8px 0;
-  line-height: 1.9;
+  line-height: 2.2;
+  color: #fff;
 }
 
-.photo-note {
-  display: inline-block;
-  color: #fff2cd;
-  border: 1px dashed #e6cb8d;
-  padding: 9px 15px;
-  border-radius: 8px;
-  font-size: 13px;
-  margin-top: 10px;
-}
+/* مرکزی ڈبے: محرابی نقشہ */
 
 .grid-container {
   display: grid;
@@ -104,28 +116,29 @@ main {
   margin: 20px 0;
 }
 
-/* خوبصورت متحرک سبز اور سنہری ڈبے */
-
 .main-card {
   display: block;
-  padding: 28px 16px;
-  background:
-    linear-gradient(145deg, #12452f, #092d20) padding-box,
-    linear-gradient(120deg, #d4af37, #fff1a8, #168653, #d4af37) border-box;
+  min-height: 230px;
+  padding: 48px 35px;
+  background-color: #610e30;
+  background-image: url('./naqsha-markazi.png');
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
   color: white;
   text-decoration: none;
-  border: 3px solid #d4af37;
-  border-radius: 18px;
-  box-shadow: 0 4px 15px #0002;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
   cursor: pointer;
   font: inherit;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  animation: goldenBorder 5s ease-in-out infinite;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  text-shadow: 0 2px 5px #250015;
 }
 
 .main-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 20px #d4af3780;
+  transform: translateY(-5px);
+  filter: brightness(1.15);
 }
 
 .main-card:active {
@@ -134,46 +147,41 @@ main {
 
 .main-card .icon {
   font-size: 42px;
+  font-family: Arial, sans-serif;
 }
 
 .main-card h2 {
   margin: 12px 0;
-  color: #f1d99b;
+  color: #ffe49b;
+  text-shadow: 0 2px 5px #300019;
 }
 
 .main-card p {
-  line-height: 1.9;
+  line-height: 2.1;
   color: #fff;
+  text-shadow: 0 2px 5px #300019;
 }
 
-@keyframes goldenBorder {
-  0% {
-    border-color: #d4af37;
-    box-shadow: 0 4px 15px #0002;
-  }
-  50% {
-    border-color: #168653;
-    box-shadow: 0 0 17px #d4af3780;
-  }
-  100% {
-    border-color: #d4af37;
-    box-shadow: 0 4px 15px #0002;
-  }
-}
+/* بٹن */
 
 .btn {
   display: inline-block;
-  padding: 11px 22px;
-  color: white;
-  background: #075b43;
-  border: 1px solid #d4af37;
+  padding: 9px 20px;
+  color: #381329;
+  background: linear-gradient(135deg, #fff0b1, #d9a638);
+  border: 1px solid #fff0b1;
   border-radius: 8px;
-  font-size: 15px;
+  font-size: 14px;
+  font-weight: bold;
+  text-shadow: none;
+  line-height: 2;
 }
 
 .video-card .btn {
-  background: #a47a2c;
+  background: linear-gradient(135deg, #fff0b1, #d9a638);
 }
+
+/* چھپے ہوئے سیکشن */
 
 .hidden {
   display: none !important;
@@ -181,22 +189,25 @@ main {
 
 .section-header {
   margin: 20px 0;
-  line-height: 2;
+  line-height: 2.2;
 }
 
 .section-header h2 {
-  color: #075b43;
+  color: #ffe0a0;
 }
 
 .back-btn {
-  padding: 11px 22px;
-  color: white;
-  background: #075b43;
-  border: none;
+  padding: 9px 20px;
+  color: #381329;
+  background: linear-gradient(135deg, #fff0b1, #d9a638);
+  border: 1px solid #fff0b1;
   border-radius: 8px;
   cursor: pointer;
-  font-size: 15px;
+  font-size: 14px;
+  font-weight: bold;
 }
+
+/* علماء کے ڈبے: لمبا جامنی نقشہ */
 
 .scholars-container {
   display: grid;
@@ -205,58 +216,115 @@ main {
 }
 
 .scholar-card {
-  background: white;
-  border: 2px solid #d4af37;
-  border-radius: 12px;
-  padding: 20px;
-  text-align: right;
-  box-shadow: 0 3px 10px #0001;
-  animation: goldenBorder 5s ease-in-out infinite;
+  min-height: 125px;
+  background-color: #53083f;
+  background-image: url('./naqsha-patti.png');
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: none;
+  border-radius: 0;
+  padding: 35px 45px;
+  text-align: center;
+  box-shadow: none;
+  color: white;
+  transition: filter 0.3s ease;
+}
+
+.scholar-card:hover {
+  filter: brightness(1.15);
 }
 
 .scholar-card h3 {
-  color: #075b43;
-  line-height: 2;
-  margin-top: 0;
+  color: #fff0b4;
+  line-height: 2.2;
+  margin: 0 0 8px;
+  text-shadow: 0 2px 5px #25001d;
 }
 
 .scholar-card a {
-  color: #075b43;
+  color: #fff0b4;
   font-weight: bold;
-  line-height: 2;
+  line-height: 2.2;
   overflow-wrap: anywhere;
+  text-shadow: 0 2px 5px #25001d;
 }
 
 .empty-note {
-  line-height: 2;
-  color: #777;
+  line-height: 2.2;
+  color: #fff0c9;
+}
+
+/* ہر صفحے کے نیچے آپ کا نام */
+
+.site-signature {
+  margin: 25px auto 0;
+  padding: 18px 10px;
+  border-top: 1px solid #d5ad54;
+  background: linear-gradient(135deg, #29051e, #4c0b37, #29051e);
+  color: #ffe2a0;
+  line-height: 2.5;
+}
+
+.site-signature .dua-line {
+  font-size: 16px;
+  color: #f5d99b;
+}
+
+.site-signature .owner-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffdf83;
+  text-shadow: 0 2px 8px #000;
 }
 
 footer {
-  margin-top: 30px;
-  padding: 23px 12px;
-  background: #043c2e;
-  color: #f1d99b;
-  line-height: 2;
-  border-top: 4px solid #c5a45a;
+  margin-top: 0;
+  padding: 18px 12px;
+  background: #170b16;
+  color: #ffe2a0;
+  line-height: 2.2;
+  border-top: 2px solid #c5a45a;
 }
 
 @media(max-width: 500px) {
   .site-header h1 {
     font-size: 31px;
   }
+
   .site-name {
     font-size: 20px;
   }
-  main {
-    padding: 17px 12px;
-  }
-}
 
-@media(prefers-reduced-motion: reduce) {
-  .main-card,
+  .tagline {
+    font-size: 13px;
+  }
+
+  main {
+    padding: 17px 10px;
+  }
+
+  .grid-container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .main-card {
+    min-height: 210px;
+    padding: 43px 30px;
+  }
+
   .scholar-card {
-    animation: none;
+    min-height: 115px;
+    padding: 30px 25px;
+  }
+
+  .astana-image {
+    width: min(100%, 270px);
+  }
+
+  .site-signature .owner-name {
+    font-size: 19px;
   }
 }
 </style>
@@ -273,12 +341,15 @@ footer {
 
 <main id="app">
 
-  <a href="#" class="quran-mahal" onclick="return false;">
-    <div class="icon">🕌</div>
+  <div class="quran-mahal">
+    <img
+      class="astana-image"
+      src="./astana-faridabad.webp"
+      alt="آستانہ عالیہ فریدآباد شریف"
+    >
     <h2>آستانہ عالیہ فریدآباد شریف</h2>
     <p>علم و فیضان کا روحانی مرکز</p>
-    <div class="photo-note">آستانہ شریف کی اصل تصویر یہاں شامل کی جائے گی</div>
-  </a>
+  </div>
 
   <section id="home-section" class="grid-container">
 
@@ -315,6 +386,11 @@ footer {
   </section>
 
 </main>
+
+<div class="site-signature">
+  <div class="dua-line">دعاؤں کا طلب گار بندہ</div>
+  <div class="owner-name">حقیر محمد عدنان چشتی</div>
+</div>
 
 <footer>
   <strong>کامل اسلام — مرکزِ فیضانِ اسلام</strong>
