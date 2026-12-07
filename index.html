@@ -6,56 +6,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>کامل اسلام | مرکزِ فیضانِ اسلام</title>
 <meta name="description" content="کامل اسلام، مرکز فیضان اسلام، آڈیو بیانات اور علماء کرام کے ویڈیو خطابات">
-  
-/* Kamil Islam - Animated Golden Cards */
-
-.main-card,
-.scholar-card {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  border: 2px solid transparent;
-  border-radius: 18px;
-  background:
-    linear-gradient(145deg, #12452f, #092d20) padding-box,
-    linear-gradient(120deg, #d4af37, #fff1a8, #168653, #d4af37) border-box;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.main-card::before,
-.scholar-card::before {
-  content: "";
-  position: absolute;
-  inset: -50%;
-  z-index: -1;
-  background: conic-gradient(
-    transparent 0deg,
-    #d4af37 70deg,
-    #fff1a8 110deg,
-    transparent 160deg
-  );
-  animation: goldenGlow 5s linear infinite;
-}
-
-.main-card:active,
-.scholar-card:active {
-  transform: scale(0.98);
-  box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
-}
-
-@keyframes goldenGlow {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .main-card::before,
-  .scholar-card::before {
-    animation: none;
-  }
-}
 
 <style>
 * {
@@ -154,23 +104,32 @@ main {
   margin: 20px 0;
 }
 
+/* خوبصورت متحرک سبز اور سنہری ڈبے */
+
 .main-card {
   display: block;
   padding: 28px 16px;
-  background: white;
-  color: #075b43;
+  background:
+    linear-gradient(145deg, #12452f, #092d20) padding-box,
+    linear-gradient(120deg, #d4af37, #fff1a8, #168653, #d4af37) border-box;
+  color: white;
   text-decoration: none;
-  border: 2px solid #dfd2ad;
-  border-radius: 16px;
-  box-shadow: 0 4px 12px #0001;
+  border: 3px solid #d4af37;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #0002;
   cursor: pointer;
   font: inherit;
-  transition: 0.2s;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: goldenBorder 5s ease-in-out infinite;
 }
 
 .main-card:hover {
   transform: translateY(-4px);
-  border-color: #b18a36;
+  box-shadow: 0 0 20px #d4af3780;
+}
+
+.main-card:active {
+  transform: scale(0.97);
 }
 
 .main-card .icon {
@@ -179,12 +138,27 @@ main {
 
 .main-card h2 {
   margin: 12px 0;
-  color: #075b43;
+  color: #f1d99b;
 }
 
 .main-card p {
   line-height: 1.9;
-  color: #555;
+  color: #fff;
+}
+
+@keyframes goldenBorder {
+  0% {
+    border-color: #d4af37;
+    box-shadow: 0 4px 15px #0002;
+  }
+  50% {
+    border-color: #168653;
+    box-shadow: 0 0 17px #d4af3780;
+  }
+  100% {
+    border-color: #d4af37;
+    box-shadow: 0 4px 15px #0002;
+  }
 }
 
 .btn {
@@ -192,7 +166,7 @@ main {
   padding: 11px 22px;
   color: white;
   background: #075b43;
-  border: none;
+  border: 1px solid #d4af37;
   border-radius: 8px;
   font-size: 15px;
 }
@@ -232,11 +206,12 @@ main {
 
 .scholar-card {
   background: white;
-  border: 1px solid #dfd2ad;
+  border: 2px solid #d4af37;
   border-radius: 12px;
   padding: 20px;
   text-align: right;
   box-shadow: 0 3px 10px #0001;
+  animation: goldenBorder 5s ease-in-out infinite;
 }
 
 .scholar-card h3 {
@@ -277,6 +252,13 @@ footer {
     padding: 17px 12px;
   }
 }
+
+@media(prefers-reduced-motion: reduce) {
+  .main-card,
+  .scholar-card {
+    animation: none;
+  }
+}
 </style>
 </head>
 
@@ -293,8 +275,7 @@ footer {
 
   <a href="#" class="quran-mahal" onclick="return false;">
     <div class="icon">🕌</div>
-    <h2>قرآن محل شریف</h2>
-    <h3>آستانہ عالیہ فریدآباد شریف</h3>
+    <h2>آستانہ عالیہ فریدآباد شریف</h2>
     <p>علم و فیضان کا روحانی مرکز</p>
     <div class="photo-note">آستانہ شریف کی اصل تصویر یہاں شامل کی جائے گی</div>
   </a>
