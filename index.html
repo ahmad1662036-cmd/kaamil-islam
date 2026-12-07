@@ -5,16 +5,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>کامل اسلام | مرکزِ فیضانِ اسلام</title>
-<meta name="description" content="کامل اسلام، مرکز فیضان اسلام، آڈیو بیانات اور علماء کرام کے ویڈیو خطابات">
+<meta name="description" content="کامل اسلام، مرکز فیضان اسلام، آڈیو بیانات، ویڈیو خطابات اور حوالہ جات">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -26,9 +24,7 @@ body {
   line-height: 2.1;
 }
 
-button {
-  font-family: inherit;
-}
+button { font-family: inherit; }
 
 .site-header {
   color: white;
@@ -71,8 +67,6 @@ main {
   padding: 22px 15px;
 }
 
-/* آستانہ شریف کی اصل تصویر */
-
 .quran-mahal {
   display: block;
   text-decoration: none;
@@ -107,8 +101,6 @@ main {
   color: #fff;
 }
 
-/* مرکزی ڈبے: محرابی نقشہ */
-
 .grid-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -141,9 +133,7 @@ main {
   filter: brightness(1.15);
 }
 
-.main-card:active {
-  transform: scale(0.97);
-}
+.main-card:active { transform: scale(0.97); }
 
 .main-card .icon {
   font-size: 42px;
@@ -162,8 +152,6 @@ main {
   text-shadow: 0 2px 5px #300019;
 }
 
-/* بٹن */
-
 .btn {
   display: inline-block;
   padding: 9px 20px;
@@ -177,24 +165,14 @@ main {
   line-height: 2;
 }
 
-.video-card .btn {
-  background: linear-gradient(135deg, #fff0b1, #d9a638);
-}
-
-/* چھپے ہوئے سیکشن */
-
-.hidden {
-  display: none !important;
-}
+.hidden { display: none !important; }
 
 .section-header {
   margin: 20px 0;
   line-height: 2.2;
 }
 
-.section-header h2 {
-  color: #ffe0a0;
-}
+.section-header h2 { color: #ffe0a0; }
 
 .back-btn {
   padding: 9px 20px;
@@ -207,8 +185,6 @@ main {
   font-weight: bold;
 }
 
-/* علماء کے ڈبے: لمبا جامنی نقشہ */
-
 .scholars-container {
   display: grid;
   gap: 15px;
@@ -216,6 +192,7 @@ main {
 }
 
 .scholar-card {
+  display: block;
   min-height: 125px;
   background-color: #53083f;
   background-image: url('./naqsha-patti.png');
@@ -228,12 +205,11 @@ main {
   text-align: center;
   box-shadow: none;
   color: white;
+  text-decoration: none;
   transition: filter 0.3s ease;
 }
 
-.scholar-card:hover {
-  filter: brightness(1.15);
-}
+.scholar-card:hover { filter: brightness(1.15); }
 
 .scholar-card h3 {
   color: #fff0b4;
@@ -241,6 +217,8 @@ main {
   margin: 0 0 8px;
   text-shadow: 0 2px 5px #25001d;
 }
+
+.scholar-card .btn { margin-top: 8px; }
 
 .scholar-card a {
   color: #fff0b4;
@@ -254,8 +232,6 @@ main {
   line-height: 2.2;
   color: #fff0c9;
 }
-
-/* ہر صفحے کے نیچے آپ کا نام */
 
 .site-signature {
   margin: 25px auto 0;
@@ -288,44 +264,24 @@ footer {
 }
 
 @media(max-width: 500px) {
-  .site-header h1 {
-    font-size: 31px;
-  }
-
-  .site-name {
-    font-size: 20px;
-  }
-
-  .tagline {
-    font-size: 13px;
-  }
-
-  main {
-    padding: 17px 10px;
-  }
-
+  .site-header h1 { font-size: 31px; }
+  .site-name { font-size: 20px; }
+  .tagline { font-size: 13px; }
+  main { padding: 17px 10px; }
   .grid-container {
     grid-template-columns: 1fr;
     gap: 12px;
   }
-
   .main-card {
     min-height: 210px;
     padding: 43px 30px;
   }
-
   .scholar-card {
     min-height: 115px;
     padding: 30px 25px;
   }
-
-  .astana-image {
-    width: min(100%, 270px);
-  }
-
-  .site-signature .owner-name {
-    font-size: 19px;
-  }
+  .astana-image { width: min(100%, 270px); }
+  .site-signature .owner-name { font-size: 19px; }
 }
 </style>
 </head>
@@ -342,11 +298,9 @@ footer {
 <main id="app">
 
   <div class="quran-mahal">
-    <img
-      class="astana-image"
+    <img class="astana-image"
       src="./astana-faridabad.webp"
-      alt="آستانہ عالیہ فریدآباد شریف"
-    >
+      alt="آستانہ عالیہ فریدآباد شریف">
     <h2>آستانہ عالیہ فریدآباد شریف</h2>
     <p>علم و فیضان کا روحانی مرکز</p>
   </div>
@@ -366,24 +320,13 @@ footer {
       <p>آڈیو بیانات، نعت، منقبت اور کلام سماعت فرمائیں</p>
       <span class="btn">آڈیو سیکشن کھولیں</span>
     </a>
-<a href="https://fikrehaq.github.io"
-   class="main-card"
-   target="_blank"
-   rel="noopener noreferrer">
 
-  <div class="icon">🎼</div>
-
-  <h2>اشعار اور نظمیں</h2>
-
-  <p>
-    مفکرِ اسلام امام الغیرت مفتی محمد فضل احمد چشتی صاحب
-    مدظلہ العالی و دیگر علماء کے اشعار اور نظمیں
-  </p>
-
-  <span class="btn">اشعار و نظمیں سماعت فرمائیں</span>
-
-</a>
-    
+    <div class="main-card" onclick="showReferenceSection()">
+      <div class="icon">📚</div>
+      <h2>حوالہ جات</h2>
+      <p>علمی تحریریں اور حوالہ جاتی بیانات</p>
+      <span class="btn">حوالہ جات کھولیں</span>
+    </div>
 
   </section>
 
@@ -401,6 +344,45 @@ footer {
       <h2 id="selected-scholar-name"></h2>
     </div>
     <div id="scholar-videos-list" class="scholars-container"></div>
+  </section>
+
+  <section id="references-section" class="hidden">
+    <div class="section-header">
+      <button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
+      <h2>حوالہ جات</h2>
+    </div>
+
+    <div class="scholars-container">
+
+      <a class="scholar-card"
+        href="https://archive.org/details/ark-islamic_202607"
+        target="_blank" rel="noopener noreferrer">
+        <h3>تحریک لبیک شریعت کے آئینے میں</h3>
+        <span class="btn">مواد کھولیں</span>
+      </a>
+
+      <a class="scholar-card"
+        href="https://archive.org/details/fekr-e-islam"
+        target="_blank" rel="noopener noreferrer">
+        <h3>انجینیئر محمد علی مرزا کا علمی محاسبہ</h3>
+        <span class="btn">مواد کھولیں</span>
+      </a>
+
+      <a class="scholar-card"
+        href="https://archive.org/details/emaam_202607"
+        target="_blank" rel="noopener noreferrer">
+        <h3>پیر نصیرالدین نصیر</h3>
+        <span class="btn">مواد کھولیں</span>
+      </a>
+
+      <a class="scholar-card"
+        href="https://archive.org/details/20261005_20261005_1922"
+        target="_blank" rel="noopener noreferrer">
+        <h3>شیعہ کے کفریہ عقائد</h3>
+        <span class="btn">مواد کھولیں</span>
+      </a>
+
+    </div>
   </section>
 
 </main>
