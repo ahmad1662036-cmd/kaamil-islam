@@ -38,9 +38,9 @@ main{max-width:1000px;margin:auto;padding:22px 15px}
 .scholar-card{display:block;min-height:125px;background-color:#53083f;background-image:url('./naqsha-patti.png');background-size:100% 100%;background-position:center;background-repeat:no-repeat;border:none;border-radius:0;padding:35px 45px;text-align:center;box-shadow:none;color:white;text-decoration:none}
 .scholar-card h3{color:#fff0b4;line-height:2.2;margin:0 0 8px;text-shadow:0 2px 5px #25001d}
 .scholar-card a{color:#fff0b4;font-weight:bold;line-height:2.2;overflow-wrap:anywhere;text-shadow:0 2px 5px #25001d}
-.download-btn{display:inline-block;margin:12px 6px 4px;padding:8px 18px;background:linear-gradient(135deg,#fff0b1,#d9a638);color:#381329;border:1px solid #fff0b1;border-radius:8px;text-decoration:none;font-size:14px;font-weight:bold;line-height:2}
-.reference-player{width:100%;aspect-ratio:16/9;border:2px solid #d9a638;border-radius:10px;background:#000}
 .reference-item{padding:25px 20px}
+.reference-player{display:block;width:100%;aspect-ratio:16/9;border:2px solid #d9a638;border-radius:10px;background:#000;margin:12px auto}
+.download-btn{display:inline-block;margin:12px 6px 4px;padding:9px 20px;background:linear-gradient(135deg,#fff0b1,#d9a638);color:#381329;border:1px solid #fff0b1;border-radius:8px;text-decoration:none;font-size:14px;font-weight:bold;line-height:2}
 .site-signature{margin:25px auto 0;padding:18px 10px;border-top:1px solid #d5ad54;background:linear-gradient(135deg,#29051e,#4c0b37,#29051e);color:#ffe2a0;line-height:2.5}
 .site-signature .dua-line{font-size:16px;color:#f5d99b}
 .site-signature .owner-name{font-size:22px;font-weight:700;color:#ffdf83;text-shadow:0 2px 8px #000}
@@ -55,6 +55,7 @@ main{padding:17px 10px}
 .scholar-card{min-height:115px;padding:30px 25px}
 .astana-image{width:min(100%,270px)}
 .site-signature .owner-name{font-size:19px}
+.reference-item{padding:22px 12px}
 }
 </style>
 </head>
@@ -68,6 +69,7 @@ main{padding:17px 10px}
 </header>
 
 <main id="app">
+
 <div class="quran-mahal">
 <img class="astana-image" src="./astana-faridabad.webp" alt="آستانہ عالیہ فریدآباد شریف">
 <h2>آستانہ عالیہ فریدآباد شریف</h2>
@@ -75,6 +77,7 @@ main{padding:17px 10px}
 </div>
 
 <section id="home-section" class="grid-container">
+
 <div class="main-card" onclick="showVideoSection()">
 <div class="icon">🎥</div>
 <h2>ویڈیو بیانات</h2>
@@ -95,6 +98,7 @@ main{padding:17px 10px}
 <p>علمی تحریریں اور حوالہ جاتی بیانات</p>
 <span class="btn">حوالہ جات کھولیں</span>
 </div>
+
 </section>
 
 <section id="video-section" class="hidden">
@@ -114,6 +118,7 @@ main{padding:17px 10px}
 </section>
 
 <section id="references-section" class="hidden">
+
 <div class="section-header">
 <button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
 <h2>حوالہ جات</h2>
@@ -127,33 +132,47 @@ main{padding:17px 10px}
 src="https://archive.org/embed/ark-islamic_202607"
 title="تحریک لبیک شریعت کے آئینے میں"
 allow="fullscreen" allowfullscreen></iframe>
-<br>
-<a class="download-btn" href="https://archive.org/details/ark-islamic_202607" target="_blank" rel="noopener noreferrer">⬇ ویڈیو ڈاؤن لوڈ کریں</a>
+<a class="download-btn"
+href="https://archive.org/details/ark-islamic_202607"
+target="_blank" rel="noopener noreferrer">⬇ ڈاؤن لوڈ کے لیے یہاں دبائیں</a>
 </div>
 
 <div class="scholar-card reference-item">
 <h3>انجینیئر محمد علی مرزا کا علمی محاسبہ</h3>
-<a class="btn" href="https://archive.org/details/fekr-e-islam" target="_blank" rel="noopener noreferrer">مواد دیکھیں</a>
-<br>
-<a class="download-btn" href="https://archive.org/details/fekr-e-islam" target="_blank" rel="noopener noreferrer">⬇ ویڈیو ڈاؤن لوڈ کریں</a>
+<iframe class="reference-player"
+src="https://archive.org/embed/fekr-e-islam"
+title="انجینیئر محمد علی مرزا کا علمی محاسبہ"
+allow="fullscreen" allowfullscreen></iframe>
+<a class="download-btn"
+href="https://archive.org/details/fekr-e-islam"
+target="_blank" rel="noopener noreferrer">⬇ ڈاؤن لوڈ کے لیے یہاں دبائیں</a>
 </div>
 
 <div class="scholar-card reference-item">
 <h3>پیر نصیرالدین نصیر</h3>
-<a class="btn" href="https://archive.org/details/emaam_202607" target="_blank" rel="noopener noreferrer">مواد دیکھیں</a>
-<br>
-<a class="download-btn" href="https://archive.org/details/emaam_202607" target="_blank" rel="noopener noreferrer">⬇ ویڈیو ڈاؤن لوڈ کریں</a>
+<iframe class="reference-player"
+src="https://archive.org/embed/emaam_202607"
+title="پیر نصیرالدین نصیر"
+allow="fullscreen" allowfullscreen></iframe>
+<a class="download-btn"
+href="https://archive.org/details/emaam_202607"
+target="_blank" rel="noopener noreferrer">⬇ ڈاؤن لوڈ کے لیے یہاں دبائیں</a>
 </div>
 
 <div class="scholar-card reference-item">
 <h3>شیعہ کے کفریہ عقائد</h3>
-<a class="btn" href="https://archive.org/details/20261005_20261005_1922" target="_blank" rel="noopener noreferrer">مواد دیکھیں</a>
-<br>
-<a class="download-btn" href="https://archive.org/details/20261005_20261005_1922" target="_blank" rel="noopener noreferrer">⬇ ویڈیو ڈاؤن لوڈ کریں</a>
+<iframe class="reference-player"
+src="https://archive.org/embed/20261005_20261005_1922"
+title="شیعہ کے کفریہ عقائد"
+allow="fullscreen" allowfullscreen></iframe>
+<a class="download-btn"
+href="https://archive.org/details/20261005_20261005_1922"
+target="_blank" rel="noopener noreferrer">⬇ ڈاؤن لوڈ کے لیے یہاں دبائیں</a>
 </div>
 
 </div>
 </section>
+
 </main>
 
 <div class="site-signature">
