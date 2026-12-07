@@ -3,11 +3,17 @@ function hideAllSections() {
   document.getElementById("home-section").classList.add("hidden");
   document.getElementById("video-section").classList.add("hidden");
   document.getElementById("scholar-videos-section").classList.add("hidden");
+  document.getElementById("references-section").classList.add("hidden");
 }
 
 function showHome() {
   hideAllSections();
   document.getElementById("home-section").classList.remove("hidden");
+}
+
+function showReferenceSection() {
+  hideAllSections();
+  document.getElementById("references-section").classList.remove("hidden");
 }
 
 async function showVideoSection() {
