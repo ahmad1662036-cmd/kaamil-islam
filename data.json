@@ -2,7 +2,7 @@
 {
   "scholars": [
     {
-      "name": "پیر طریقت رہبر شریعت قطب الوجود حضور قبلہ خواجہ محمد شفیع چشتی گولڑوی رحمۃ اللہ علیہ",
+      "name": "پیر طریقت رہبر شریعت قطب الوجود حضور قبلہ خواجہ محمد شفیع چشتی گولڑوی رحمۃ اللّٰہ علیہ",
       "playlists": [],
       "videos": []
     },
@@ -14,17 +14,69 @@
     {
       "name": "مفکر اسلام امام الغیرت مفتی اعظم حضور قبلہ مفتی محمد فضل احمد چشتی گولڑوی مد ظلہ العالی",
       "playlists": [],
-      "videos": []
+      "videos": [
+        {
+          "title": "حضور کی امد اور توحید و شرک لاہور",
+          "url": "https://youtu.be/plE1AsBtifA"
+        },
+        {
+          "title": "حضور پاک کی مکی زندگی مبارک اور معراج شریف کی حکمت",
+          "url": "https://youtu.be/Y47XPrcNhbQ"
+        },
+        {
+          "title": "اسلام میں مجرم کو تین دن سولی پر لٹکانے کا ثبوت",
+          "url": "https://youtu.be/ZTqyysjChek"
+        },
+        {
+          "title": "چیف جسٹس کا رد ڈونگی گراؤنڈ ماڈل ٹاؤن لاہور",
+          "url": "https://youtu.be/iTVYtN2nMJo"
+        },
+        {
+          "title": "غلط پڑھنے سے نہ پڑھنا بہتر ہے پاک پتن شریف",
+          "url": "https://youtu.be/MH2n0Onjh10"
+        },
+        {
+          "title": "پتنگ بازی پر مختصر تبصرہ لاہور",
+          "url": "https://youtu.be/FL3tV--Fmro"
+        },
+        {
+          "title": "آخرت پر ایمان لانا اڈا باریکا منچن آباد",
+          "url": "https://youtu.be/EY6DkxMfr3A"
+        },
+        {
+          "title": "گستاخ رسول کے متعلق چند گزارشات منڈی احمد آباد اوکاڑہ",
+          "url": "https://youtu.be/M0MKwury5P0"
+        },
+        {
+          "title": "صحابہ کرام اور اسلام پسند دیہاتیوں کی زندگی میں مناسبت منڈی احمد آباد چوک حافظ لال",
+          "url": "https://youtu.be/bf4wN4OwYlA"
+        }
+      ]
     },
     {
       "name": "حضرت علامہ مولانا قاری جاوید احمد چشتی صاحب",
       "playlists": [
         {
-          "title": "مولانا قاری جاوید احمد چشتی صاحب کے تمام ویڈیو بیانات",
+          "title": "قاری جاوید احمد چشتی صاحب کے تمام بیانات",
           "url": "https://youtube.com/playlist?list=PLHjIlrt7xDfKneOxElFIrqmB69kOEVYyG&si=rXvKZluxDaZilOfC"
         }
       ],
       "videos": []
+    },
+    {
+      "name": "حضرت علامہ مولانا مفتی نور محمد چشتی صاحب",
+      "playlists": [],
+      "videos": []
+    },
+    {
+      "name": "تمام مکس بیانات",
+      "playlists": [],
+      "videos": [
+        {
+          "title": "ARK Islamic Studio — تمام مکس بیانات دیکھیں",
+          "url": "https://www.youtube.com/@arkislamicstudio8973"
+        }
+      ]
     }
   ]
 }
