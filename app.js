@@ -112,3 +112,14 @@ function addVideoLink(container, title, url) {
   card.appendChild(link);
   container.appendChild(card);
 }
+
+// شیئر کیے گئے لنک کے مطابق متعلقہ سیکشن کھولیں
+window.addEventListener("DOMContentLoaded", function() {
+  if (window.location.hash === "#video-section") {
+    showVideoSection();
+  } else if (window.location.hash === "#references-section") {
+    showReferenceSection();
+  } else {
+    showHome();
+  }
+});
