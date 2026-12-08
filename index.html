@@ -6,441 +6,159 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>کامل اسلام | مرکزِ فیضانِ اسلام</title>
 <meta name="description" content="کامل اسلام، مرکز فیضان اسلام، آڈیو بیانات، ویڈیو خطابات اور حوالہ جات">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
-
 <style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: 'Noto Nastaliq Urdu', serif;
-  direction: rtl;
-  text-align: center;
-  color: #fff;
-  background: #170b16;
-  line-height: 2.1;
-}
-
-button { font-family: inherit; }
-
-.site-header {
-  color: white;
-  padding: 35px 15px 28px;
-  background: linear-gradient(140deg, #31051f, #650b43, #31051f);
-  border-bottom: 5px solid #e8b94e;
-  box-shadow: 0 5px 20px #0008;
-}
-
-.site-header h1 {
-  margin: 0;
-  color: #ffe6a0;
-  font-size: 38px;
-  text-shadow: 0 2px 8px #000;
-}
-
-.english-title {
-  direction: ltr;
-  letter-spacing: 3px;
-  font-family: Arial, sans-serif;
-  font-size: 20px;
-  margin: 9px 0;
-}
-
-.site-name {
-  color: #ffdf91;
-  font-size: 23px;
-  margin: 15px 0 8px;
-}
-
-.tagline {
-  line-height: 2.2;
-  font-size: 15px;
-  margin: 8px 0 0;
-}
-
-main {
-  max-width: 1000px;
-  margin: auto;
-  padding: 22px 15px;
-}
-
-.quran-mahal {
-  display: block;
-  text-decoration: none;
-  color: white;
-  margin: 5px 0 30px;
-  padding: 25px 15px;
-  border: 2px solid #e9bd5c;
-  border-radius: 18px;
-  background: linear-gradient(145deg, #350b28, #65103f, #350b28);
-  box-shadow: 0 0 22px #d6a63c55;
-}
-
-.astana-image {
-  display: block;
-  width: min(100%, 310px);
-  aspect-ratio: 1 / 1;
-  object-fit: contain;
-  margin: 0 auto 15px;
-  border-radius: 12px;
-}
-
-.quran-mahal h2 {
-  color: #ffe3a0;
-  margin: 8px 0;
-  font-size: 26px;
-  text-shadow: 0 2px 5px #000;
-}
-
-.quran-mahal p {
-  margin: 8px 0;
-  line-height: 2.2;
-  color: #fff;
-}
-
-.grid-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 18px;
-  margin: 20px 0;
-}
-
-.main-card {
-  display: block;
-  min-height: 230px;
-  padding: 48px 35px;
-  background-color: #610e30;
-  background-image: url('./naqsha-markazi.png');
-  background-size: 100% 100%;
-  background-position: center;
-  background-repeat: no-repeat;
-  color: white;
-  text-decoration: none;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
-  cursor: pointer;
-  font: inherit;
-  transition: transform 0.3s ease, filter 0.3s ease;
-  text-shadow: 0 2px 5px #250015;
-}
-
-.main-card:hover {
-  transform: translateY(-5px);
-  filter: brightness(1.15);
-}
-
-.main-card:active { transform: scale(0.97); }
-
-.main-card .icon {
-  font-size: 42px;
-  font-family: Arial, sans-serif;
-}
-
-.main-card h2 {
-  margin: 12px 0;
-  color: #ffe49b;
-  text-shadow: 0 2px 5px #300019;
-}
-
-.main-card p {
-  line-height: 2.1;
-  color: #fff;
-  text-shadow: 0 2px 5px #300019;
-}
-
-.btn {
-  display: inline-block;
-  padding: 9px 20px;
-  color: #381329;
-  background: linear-gradient(135deg, #fff0b1, #d9a638);
-  border: 1px solid #fff0b1;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: bold;
-  text-shadow: none;
-  line-height: 2;
-}
-
-.hidden { display: none !important; }
-
-.section-header {
-  margin: 20px 0;
-  line-height: 2.2;
-}
-
-.section-header h2 { color: #ffe0a0; }
-
-.back-btn {
-  padding: 9px 20px;
-  color: #381329;
-  background: linear-gradient(135deg, #fff0b1, #d9a638);
-  border: 1px solid #fff0b1;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-.scholars-container {
-  display: grid;
-  gap: 15px;
-  margin-top: 20px;
-}
-
-.scholar-card {
-  display: block;
-  min-height: 125px;
-  background-color: #53083f;
-  background-image: url('./naqsha-patti.png');
-  background-size: 100% 100%;
-  background-position: center;
-  background-repeat: no-repeat;
-  border: none;
-  border-radius: 0;
-  padding: 35px 45px;
-  text-align: center;
-  box-shadow: none;
-  color: white;
-  text-decoration: none;
-  transition: filter 0.3s ease;
-}
-
-.scholar-card:hover { filter: brightness(1.15); }
-
-.scholar-card h3 {
-  color: #fff0b4;
-  line-height: 2.2;
-  margin: 0 0 8px;
-  text-shadow: 0 2px 5px #25001d;
-}
-
-.scholar-card .btn { margin-top: 8px; }
-
-.scholar-card a {
-  color: #fff0b4;
-  font-weight: bold;
-  line-height: 2.2;
-  overflow-wrap: anywhere;
-  text-shadow: 0 2px 5px #25001d;
-}
-
-.scholar-card iframe {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  border: 1px solid #d9a638;
-  border-radius: 8px;
-  background: #000;
-  margin: 12px auto;
-}
-
-.archive-download {
-  margin-top: 12px;
-}
-
-.empty-note {
-  line-height: 2.2;
-  color: #fff0c9;
-}
-
-.site-signature {
-  margin: 25px auto 0;
-  padding: 18px 10px;
-  border-top: 1px solid #d5ad54;
-  background: linear-gradient(135deg, #29051e, #4c0b37, #29051e);
-  color: #ffe2a0;
-  line-height: 2.5;
-}
-
-.site-signature .dua-line {
-  font-size: 16px;
-  color: #f5d99b;
-}
-
-.site-signature .owner-name {
-  font-size: 22px;
-  font-weight: 700;
-  color: #ffdf83;
-  text-shadow: 0 2px 8px #000;
-}
-
-footer {
-  margin-top: 0;
-  padding: 18px 12px;
-  background: #170b16;
-  color: #ffe2a0;
-  line-height: 2.2;
-  border-top: 2px solid #c5a45a;
-}
-
-@media(max-width: 500px) {
-  .site-header h1 { font-size: 31px; }
-  .site-name { font-size: 20px; }
-  .tagline { font-size: 13px; }
-  main { padding: 17px 10px; }
-  .grid-container {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-  .main-card {
-    min-height: 210px;
-    padding: 43px 30px;
-  }
-  .scholar-card {
-    min-height: 115px;
-    padding: 30px 25px;
-  }
-  .astana-image { width: min(100%, 270px); }
-  .site-signature .owner-name { font-size: 19px; }
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Nastaliq Urdu',serif;direction:rtl;text-align:center;color:#fff;background:#170b16;line-height:2.1}
+button{font-family:inherit}
+.site-header{color:white;padding:35px 15px 28px;background:linear-gradient(140deg,#31051f,#650b43,#31051f);border-bottom:5px solid #e8b94e;box-shadow:0 5px 20px #0008}
+.site-header h1{margin:0;color:#ffe6a0;font-size:38px;text-shadow:0 2px 8px #000}
+.english-title{direction:ltr;letter-spacing:3px;font-family:Arial,sans-serif;font-size:20px;margin:9px 0}
+.site-name{color:#ffdf91;font-size:23px;margin:15px 0 8px}
+.tagline{line-height:2.2;font-size:15px;margin:8px 0 0}
+main{max-width:1000px;margin:auto;padding:22px 15px}
+.quran-mahal{display:block;color:white;margin:5px 0 30px;padding:25px 15px;border:2px solid #e9bd5c;border-radius:18px;background:linear-gradient(145deg,#350b28,#65103f,#350b28);box-shadow:0 0 22px #d6a63c55}
+.astana-image{display:block;width:min(100%,310px);aspect-ratio:1/1;object-fit:contain;margin:0 auto 15px;border-radius:12px}
+.quran-mahal h2{color:#ffe3a0;margin:8px 0;font-size:26px;text-shadow:0 2px 5px #000}
+.quran-mahal p{margin:8px 0;line-height:2.2}
+.grid-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:20px 0}
+.main-card{display:block;min-height:230px;padding:48px 35px;background-color:#610e30;background-image:url('./naqsha-markazi.png');background-size:100% 100%;background-position:center;background-repeat:no-repeat;color:white;text-decoration:none;border:none;border-radius:0;box-shadow:none;cursor:pointer;font:inherit;text-shadow:0 2px 5px #250015;transition:transform .3s ease,filter .3s ease}
+.main-card:hover{transform:translateY(-5px);filter:brightness(1.15)}
+.main-card .icon{font-size:42px;font-family:Arial,sans-serif}
+.main-card h2{margin:12px 0;color:#ffe49b}
+.main-card p{line-height:2.1;color:#fff}
+.btn{display:inline-block;padding:9px 20px;color:#381329;background:linear-gradient(135deg,#fff0b1,#d9a638);border:1px solid #fff0b1;border-radius:8px;font-size:14px;font-weight:bold;text-shadow:none;line-height:2;text-decoration:none;cursor:pointer}
+.hidden{display:none!important}
+.section-header{margin:20px 0;line-height:2.2}
+.section-header h2{color:#ffe0a0}
+.back-btn{padding:9px 20px;color:#381329;background:linear-gradient(135deg,#fff0b1,#d9a638);border:1px solid #fff0b1;border-radius:8px;cursor:pointer;font-size:14px;font-weight:bold}
+.scholars-container{display:grid;gap:15px;margin-top:20px}
+.scholar-card{display:block;min-height:125px;background-color:#53083f;background-image:url('./naqsha-patti.png');background-size:100% 100%;background-position:center;background-repeat:no-repeat;border:none;border-radius:0;padding:35px 45px;text-align:center;box-shadow:none;color:white;text-decoration:none}
+.scholar-card h3{color:#fff0b4;line-height:2.2;margin:0 0 8px;text-shadow:0 2px 5px #25001d}
+.scholar-card a{color:#fff0b4;font-weight:bold;line-height:2.2;overflow-wrap:anywhere;text-shadow:0 2px 5px #25001d}
+.reference-item{padding:25px 20px}
+.reference-item:hover{filter:brightness(1.15)}
+.reference-item h3{margin:0 0 12px}
+.reference-item .btn{margin-top:8px}
+.site-signature{margin:25px auto 0;padding:18px 10px;border-top:1px solid #d5ad54;background:linear-gradient(135deg,#29051e,#4c0b37,#29051e);color:#ffe2a0;line-height:2.5}
+.site-signature .dua-line{font-size:16px;color:#f5d99b}
+.site-signature .owner-name{font-size:22px;font-weight:700;color:#ffdf83;text-shadow:0 2px 8px #000}
+footer{padding:18px 12px;background:#170b16;color:#ffe2a0;line-height:2.2;border-top:2px solid #c5a45a}
+@media(max-width:500px){
+.site-header h1{font-size:31px}
+.site-name{font-size:20px}
+.tagline{font-size:13px}
+main{padding:17px 10px}
+.grid-container{grid-template-columns:1fr;gap:12px}
+.main-card{min-height:210px;padding:43px 30px}
+.scholar-card{min-height:115px;padding:30px 25px}
+.astana-image{width:min(100%,270px)}
+.site-signature .owner-name{font-size:19px}
+.reference-item{padding:22px 12px}
 }
 </style>
 </head>
-
 <body>
-
 <header class="site-header">
-  <h1>کامل اسلام</h1>
-  <div class="english-title">KAMIL ISLAM</div>
-  <div class="site-name">مرکزِ فیضانِ اسلام</div>
-  <p class="tagline">قرآن و سنت کے علمی، روحانی اور اصلاحی پیغامات کا مرکز</p>
+<h1>کامل اسلام</h1>
+<div class="english-title">KAMIL ISLAM</div>
+<div class="site-name">مرکزِ فیضانِ اسلام</div>
+<p class="tagline">قرآن و سنت کے علمی، روحانی اور اصلاحی پیغامات کا مرکز</p>
 </header>
 
 <main id="app">
 
-  <div class="quran-mahal">
-    <img class="astana-image"
-      src="./astana-faridabad.webp"
-      alt="آستانہ عالیہ فریدآباد شریف">
-    <h2>آستانہ عالیہ فریدآباد شریف</h2>
-    <p>علم و فیضان کا روحانی مرکز</p>
-  </div>
+<div class="quran-mahal">
+<img class="astana-image" src="./astana-faridabad.webp" alt="آستانہ عالیہ فریدآباد شریف">
+<h2>آستانہ عالیہ فریدآباد شریف</h2>
+<p>علم و فیضان کا روحانی مرکز</p>
+</div>
 
-  <section id="home-section" class="grid-container">
+<section id="home-section" class="grid-container">
+<div class="main-card" onclick="showVideoSection()">
+<div class="icon">🎥</div>
+<h2>ویڈیو بیانات</h2>
+<p>علماء کرام و مشائخ عظام کے خطابات اور یوٹیوب پلے لسٹس</p>
+<button class="btn">ویڈیو سیکشن کھولیں</button>
+</div>
 
-    <div class="main-card video-card" onclick="showVideoSection()">
-      <div class="icon">🎥</div>
-      <h2>ویڈیو بیانات</h2>
-      <p>علماء کرام و مشائخ عظام کے خطابات اور یوٹیوب پلے لسٹس</p>
-      <button class="btn">ویڈیو سیکشن کھولیں</button>
-    </div>
+<a href="https://fikrehaq.github.io" class="main-card">
+<div class="icon">🎧</div>
+<h2>آڈیو بیانات شریف</h2>
+<p>آڈیو بیانات، نعت، منقبت اور کلام سماعت فرمائیں</p>
+<span class="btn">آڈیو سیکشن کھولیں</span>
+</a>
 
-    <a href="https://fikrehaq.github.io" class="main-card">
-      <div class="icon">🎧</div>
-      <h2>آڈیو بیانات شریف</h2>
-      <p>آڈیو بیانات، نعت، منقبت اور کلام سماعت فرمائیں</p>
-      <span class="btn">آڈیو سیکشن کھولیں</span>
-    </a>
+<div class="main-card" onclick="showReferenceSection()">
+<div class="icon">📚</div>
+<h2>حوالہ جات</h2>
+<p>علمی تحریریں اور حوالہ جاتی بیانات</p>
+<span class="btn">حوالہ جات کھولیں</span>
+</div>
+</section>
 
-    <div class="main-card" onclick="showReferenceSection()">
-      <div class="icon">📚</div>
-      <h2>حوالہ جات</h2>
-      <p>علمی تحریریں اور حوالہ جاتی بیانات</p>
-      <span class="btn">حوالہ جات کھولیں</span>
-    </div>
+<section id="video-section" class="hidden">
+<div class="section-header">
+<button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
+<h2>مشائخ عظام و علماء کرام</h2>
+</div>
+<div id="scholars-list" class="scholars-container"></div>
+</section>
 
-  </section>
+<section id="scholar-videos-section" class="hidden">
+<div class="section-header">
+<button class="back-btn" onclick="showVideoSection()">واپس علماء کی فہرست</button>
+<h2 id="selected-scholar-name"></h2>
+</div>
+<div id="scholar-videos-list" class="scholars-container"></div>
+</section>
 
-  <section id="video-section" class="hidden">
-    <div class="section-header">
-      <button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
-      <h2>مشائخ عظام و علماء کرام</h2>
-    </div>
-    <div id="scholars-list" class="scholars-container"></div>
-  </section>
+<section id="references-section" class="hidden">
+<div class="section-header">
+<button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
+<h2>حوالہ جات</h2>
+</div>
 
-  <section id="scholar-videos-section" class="hidden">
-    <div class="section-header">
-      <button class="back-btn" onclick="showVideoSection()">واپس علماء کی فہرست</button>
-      <h2 id="selected-scholar-name"></h2>
-    </div>
-    <div id="scholar-videos-list" class="scholars-container"></div>
-  </section>
+<div class="scholars-container">
 
-  <section id="references-section" class="hidden">
-    <div class="section-header">
-      <button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
-      <h2>حوالہ جات</h2>
-    </div>
+<a class="scholar-card reference-item" href="https://archive.org/details/ark-islamic_202607" target="_blank" rel="noopener noreferrer">
+<h3>تحریک لبیک شریعت کے آئینے میں</h3>
+<span class="btn">فولڈر کھولیں</span>
+</a>
 
-    <div class="scholars-container">
+<a class="scholar-card reference-item" href="https://archive.org/details/fekr-e-islam" target="_blank" rel="noopener noreferrer">
+<h3>انجینیئر محمد علی مرزا کا علمی محاسبہ</h3>
+<span class="btn">فولڈر کھولیں</span>
+</a>
 
-      <div class="scholar-card">
-        <h3>تحریک لبیک شریعت کے آئینے میں</h3>
-        <iframe
-          src="https://archive.org/embed/ark-islamic_202607"
-          height="300"
-          allowfullscreen>
-        </iframe>
-        <a class="btn archive-download"
-          href="https://archive.org/download/ark-islamic_202607"
-          target="_blank" rel="noopener noreferrer">
-          ویڈیو فائلیں دیکھیں / ڈاؤن لوڈ کریں
-        </a>
-      </div>
+<a class="scholar-card reference-item" href="https://archive.org/details/emaam_202607" target="_blank" rel="noopener noreferrer">
+<h3>پیر نصیرالدین نصیر</h3>
+<span class="btn">فولڈر کھولیں</span>
+</a>
 
-      <div class="scholar-card">
-        <h3>انجینیئر محمد علی مرزا کا علمی محاسبہ</h3>
-        <iframe
-          src="https://archive.org/embed/fekr-e-islam"
-          height="300"
-          allowfullscreen>
-        </iframe>
-        <a class="btn archive-download"
-          href="https://archive.org/download/fekr-e-islam"
-          target="_blank" rel="noopener noreferrer">
-          ویڈیو فائلیں دیکھیں / ڈاؤن لوڈ کریں
-        </a>
-      </div>
+<a class="scholar-card reference-item" href="https://archive.org/details/20261005_20261005_1922" target="_blank" rel="noopener noreferrer">
+<h3>ردِ روافض</h3>
+<span class="btn">فولڈر کھولیں</span>
+</a>
 
-      <div class="scholar-card">
-        <h3>پیر نصیرالدین نصیر</h3>
-        <iframe
-          src="https://archive.org/embed/emaam_202607"
-          height="300"
-          allowfullscreen>
-        </iframe>
-        <a class="btn archive-download"
-          href="https://archive.org/download/emaam_202607"
-          target="_blank" rel="noopener noreferrer">
-          ویڈیو فائلیں دیکھیں / ڈاؤن لوڈ کریں
-        </a>
-      </div>
-
-      <div class="scholar-card">
-        <h3>ردِ روافض</h3>
-        <iframe
-          src="https://archive.org/embed/20261005_20261005_1922"
-          height="300"
-          allowfullscreen>
-        </iframe>
-        <a class="btn archive-download"
-          href="https://archive.org/download/20261005_20261005_1922"
-          target="_blank" rel="noopener noreferrer">
-          ویڈیو فائلیں دیکھیں / ڈاؤن لوڈ کریں
-        </a>
-      </div>
-
-    </div>
-  </section>
+</div>
+</section>
 
 </main>
 
 <div class="site-signature">
-  <div class="dua-line">دعاؤں کا طلب گار بندہ</div>
-  <div class="owner-name">حقیر محمد عدنان چشتی</div>
+<div class="dua-line">دعاؤں کا طلب گار بندہ</div>
+<div class="owner-name">حقیر محمد عدنان چشتی</div>
 </div>
 
 <footer>
-  <strong>کامل اسلام — مرکزِ فیضانِ اسلام</strong>
-  <br>
-  جملہ حقوق محفوظ ہیں © 2026
+<strong>کامل اسلام — مرکزِ فیضانِ اسلام</strong>
+<br>
+جملہ حقوق محفوظ ہیں © 2026
 </footer>
 
 <script src="app.js"></script>
-
 </body>
 </html>
