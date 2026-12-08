@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>پیر نصیرالدین نصیر کے بیانات | کامل اسلام</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:15px;background:#170b16;color:white;font-family:'Noto Nastaliq Urdu',serif;text-align:center;line-height:2.2}
+header{background:linear-gradient(140deg,#31051f,#650b43,#31051f);border:2px solid #e8b94e;border-radius:14px;padding:18px 10px;margin-bottom:22px}
+h1{color:#ffe6a0;font-size:25px}
+.video-list{max-width:750px;margin:auto;display:grid;gap:13px}
+.video-card{background:#53083f;border:1px solid #d9a638;border-radius:12px;padding:15px}
+.video-card h3{color:#fff0b4;font-size:17px;margin:0 0 10px}
+.btn{display:inline-block;background:linear-gradient(135deg,#fff0b1,#d9a638);color:#381329;padding:5px 18px;border-radius:7px;text-decoration:none;font-weight:bold}
+.back{margin-top:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>پیر نصیرالدین نصیر</h1>
+<p>تمام ویڈیو بیانات</p>
+</header>
+
+<div class="video-list" id="videos"></div>
+
+<a class="btn back" href="index.html">واپس مرکزی صفحہ</a>
+
+<script>
+const folder = "https://archive.org/download/emaam_202607/";
+
+const videos = [
+{
+title:"اولیإ سے مانگنا شریک کہ دیا نصیر صاحب نے",
+file:"اولیإ سے مانگنا شریک کہ دیا نصیر صاحب نے.mp4"
+},
+{
+title:"سید لڑکی کا نکاح غیر سید سے جائز",
+file:"سید لڑکی کا نکاح غیر سید سے جاہز.mp4"
+},
+{
+title:"شیعہ کو کافر کہنا گناہ ہے — پیر نصیر",
+file:"شعیہ کو کافر کہنا گناہ ہے پیڑ نصیر.mp4"
+},
+{
+title:"میں شیعوں سے محبت کیوں کرتا ہوں — سنی پیر نصیر الدین نصیر",
+file:"میں_شیعوں_سے_محبت_کیوں_کرتا_ہوں_--_سنی_پیر_نصیر_دین_نصیر.mp4"
+},
+{
+title:"نصیر کا حضرت علی کے بارے موقف",
+file:"نصیر کا حضرت علی کے بارے موقف.mp4"
+},
+{
+title:"پیر نصیر نے تمام اہلسنت کے مذہب سے ہٹ کے مدد مانگنے کو شرک قرار دے دیا",
+file:"پیر نصیر نے تمام اہلسنت کے مذہب سے ہٹ کے مدد مانگنے کو شرک قرار دے دیا.mp4"
+},
+{
+title:"پیر نصیر پر سعید اسد کا تبصرہ",
+file:"پیر نصیرپر سعید اسد کا تبصرہ.mp4"
+}
+];
+
+const container = document.getElementById("videos");
+
+videos.forEach(function(video,index){
+  const card = document.createElement("div");
+  card.className = "video-card";
+
+  const title = document.createElement("h3");
+  title.textContent = (index + 1) + "۔ " + video.title;
+
+  const link = document.createElement("a");
+  link.className = "btn";
+  link.textContent = "▶ ویڈیو دیکھیں / ڈاؤن لوڈ کریں";
+  link.href = folder + encodeURIComponent(video.file);
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+
+  card.appendChild(title);
+  card.appendChild(link);
+  container.appendChild(card);
+});
+</script>
+
+</body>
+</html>
