@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحریک لبیک کے متعلق بیانات | کامل اسلام</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:15px;background:#170b16;color:white;font-family:'Noto Nastaliq Urdu',serif;text-align:center;line-height:2.2}
+header{background:linear-gradient(140deg,#31051f,#650b43,#31051f);border:2px solid #e8b94e;border-radius:14px;padding:18px 10px;margin-bottom:22px}
+h1{color:#ffe6a0;font-size:25px}
+.video-list{max-width:750px;margin:auto;display:grid;gap:13px}
+.video-card{background:#53083f;border:1px solid #d9a638;border-radius:12px;padding:15px}
+.video-card h3{color:#fff0b4;font-size:17px;margin:0 0 10px}
+.btn{display:inline-block;background:linear-gradient(135deg,#fff0b1,#d9a638);color:#381329;padding:5px 18px;border-radius:7px;text-decoration:none;font-weight:bold}
+.back{margin-top:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>تحریک لبیک کے متعلق بیانات</h1>
+<p>تمام ویڈیو بیانات</p>
+</header>
+
+<div class="video-list" id="videos"></div>
+
+<a class="btn back" href="index.html">واپس مرکزی صفحہ</a>
+
+<script>
+const folder = "https://archive.org/download/ark-islamic_202607/";
+
+const files = [
+"VID-20221115-WA0108.mp4",
+"VID-20221119-WA0032.mp4",
+"VID-20221120-WA0032.mp4",
+"VID-20221120-WA0034.mp4",
+"VID-20221120-WA0035.mp4",
+"VID-20221121-WA0029.mp4",
+"VID-20230109-WA0206.mp4",
+"VID-20230109-WA0215.mp4",
+"VID-20230201-WA0272.mp4",
+"VID-20230213-WA0355.mp4",
+"VID-20230218-WA0433.mp4",
+"VID-20230218-WA0683.mp4",
+"VID-20230218-WA0712.mp4",
+"VID-20230218-WA0726.mp4",
+"VID-20230219-WA0151.mp4",
+"VID-20230219-WA0152.mp4",
+"VID-20230219-WA0161.mp4",
+"VID-20230219-WA0194.mp4",
+"VID-20230219-WA0202.mp4",
+"VID-20230227-WA0468.mp4",
+"VID-20230227-WA0470.mp4",
+"VID-20230405-WA0053.mp4",
+"VID-20230413-WA0208.mp4",
+"VID-20230413-WA0210.mp4",
+"VID-20230413-WA0329.mp4",
+"VID-20230423-WA0130.mp4",
+"VID-20230604-WA0117.mp4",
+"VID-20230609-WA0156.mp4",
+"VID-20230627-WA0127.mp4",
+"VID-20230910-WA0069.mp4",
+"VID-20230910-WA0074.mp4",
+"VID-20230910-WA0187.mp4",
+"VID-20240723-WA0089.mp4",
+"VID-20241021-WA0077.mp4",
+"VID-20241024-WA0057.mp4",
+"VID-20241103-WA0025.mp4",
+"VID-20241125-WA0005.mp4",
+
+"بلیک اور اتو ملنگ.mp4",
+"بلیک اور کوڈو.mp4",
+"بلیک والوں کا معاہدہ.mp4",
+"بلیک والوں کی گالیاں اور سبوت.mp4",
+"بلیک والی عورتیں.mp4",
+"بلیک والے .mp4",
+"بلیک والے اور افضل قادری.mp4",
+"بلیک والے اورعورتوں کا شرعی مسئلہ.mp4",
+"بلیک والے حکومت کو دھمکی.mp4",
+"بلیک والے عورتوں کو باہر نکالنے کا مشورہ.mp4",
+"بلیک والے عورتوں کے فنگشن میں.mp4",
+"بلیک والے یزید کو کافر نہیں کہتے.mp4",
+"بلیک والے یزیدی کیوں نہیں.mp4",
+"بلیک والے.mp4",
+"بلیک پارٹی ووٹوں کے بدلے جنت.mp4",
+"بلیک کا رینٹ اے عشق.mp4",
+"بلیک گالیوں کا سبوط.mp4",
+"بلیک.mp4",
+"بلیکنی.mp4",
+"بلیکیوں کا فراڈ.mp4",
+"بلیکیے نے تائید کر دی.mp4",
+"بلیک۔ہمارہ اختلاف ایسے ہے جیسے چار اماموں کا اختلاف.mp4",
+"تبدیلی تب آئے گی جب تم بیدار ہو جائو گے.mp4",
+"جلالی اور بلیک والے.mp4",
+"حضور تاج شرعیہ اور بلیک والے.mp4",
+"خادم رضوی صاحب چشتی صاحب کو دعوت خطاب دیتے ہوۓ.mp4",
+"سادھو فاروق.mp4",
+"سادھو کا تیمم.mp4",
+"سعد کی گاڑی کی حقیقت.mp4",
+"شغل.mp4",
+"صحابہ کرام سمندروں میں گھوڑے دوڑا کر بھی حق.mp4.mp4",
+"غفران سیالوی ووٹوں کے بارے.mp4",
+"غفران سیالوی پیروں کے بارے میں.mp4",
+"مذہبی کارڈ بلیک پارٹی.mp4",
+"ووٹوں سے اسلامی حکومت نہیں آسکتی.mp4",
+"ووٹوں کے بارے بیمثال گفتگو.mp4",
+"ووٹوں کے متعلق اجمل رضا قادری.mp4",
+"پولیس کے فضائل . خادم رضوی .mp4"
+];
+
+const container = document.getElementById("videos");
+
+files.forEach(function(filename,index){
+  const card = document.createElement("div");
+  card.className = "video-card";
+
+  const title = document.createElement("h3");
+  title.textContent = filename.startsWith("VID-")
+    ? "تحریک لبیک کے متعلق بیان نمبر " + (index + 1)
+    : filename.replace(/\.mp4$/i,"");
+
+  const link = document.createElement("a");
+  link.className = "btn";
+  link.textContent = "▶ ویڈیو دیکھیں / ڈاؤن لوڈ کریں";
+  link.href = folder + encodeURIComponent(filename);
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+
+  card.appendChild(title);
+  card.appendChild(link);
+  container.appendChild(card);
+});
+</script>
+
+</body>
+</html>
