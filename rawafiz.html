@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ردِ روافض — ویڈیو بیانات</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 15px;
+  background: #170b16;
+  color: white;
+  font-family: 'Noto Nastaliq Urdu', serif;
+  text-align: center;
+  line-height: 2.2;
+}
+header {
+  background: linear-gradient(140deg,#31051f,#650b43,#31051f);
+  border: 2px solid #e8b94e;
+  border-radius: 14px;
+  padding: 18px 10px;
+  margin-bottom: 22px;
+}
+h1 { color: #ffe6a0; font-size: 27px; }
+.video-list {
+  max-width: 750px;
+  margin: auto;
+  display: grid;
+  gap: 13px;
+}
+.video-card {
+  background: #53083f;
+  border: 1px solid #d9a638;
+  border-radius: 12px;
+  padding: 15px;
+}
+.video-card h3 {
+  color: #fff0b4;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg,#fff0b1,#d9a638);
+  color: #381329;
+  padding: 5px 18px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.back {
+  display: inline-block;
+  margin-top: 25px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>ردِ روافض</h1>
+  <p>تمام ویڈیو بیانات</p>
+</header>
+
+<div class="video-list" id="videos"></div>
+
+<a class="btn back" href="index.html">واپس مرکزی صفحہ</a>
+
+<script>
+const folder = "https://archive.org/download/20261005_20261005_1922/";
+
+const videos = [
+"ایک شعیہ نے بی بی فاطمہ رضی اللہ عنہ کا واقعہ جھوٹا ہونے کی تصدیق کر دی.mp4",
+"حضور صلی اللہ علیہ وسلم کی چار بیٹیاں شیوں کی کتب سے حوالہ.mp4",
+"رافضیت خارجیت اور سنیت کا تعارف.mp4",
+"رافضیوں کے اعتراض کا جواب.mp4",
+"سر پر مٹی ڈال کے ماتم.mp4",
+"سنیوں کو ختم کریں گے شیعوں کا اعلان.mp4",
+"سچی سچی دس مینوں اے سباٸ تیرے کی لگدن.mp4",
+"سیدہ ام کلثوم رضی اللہ عنہا بنت مولا علی سرکار کا نکاح سیدنا فاروق اعظم سرکار سے.mp4",
+"شعیوں کی صحابہ کو نمازمیں گالیاں.mp4",
+"شعیہ امام حسن رضی اللہ عنہ کے دشمن شعیہ کی زبانی.mp4",
+"شعیہ اور سنی کا نکاح کیسا.mp4",
+"شعیہ ذاکر کے کفریات.mp4",
+"شعیہ سے بعث.mp4",
+"شعیہ کا ڈرامہ.mp4",
+"شعیہ کے بارے حدیث شریف.mp4",
+"شعیہ کے ساتھ بحث1.mp4",
+"شعیہ کے ساتھ بحث2.mp4",
+"شیعوں کے کفریات .mp4",
+"شیعوں کا کفر.mp4",
+"شیعوں کی بکواس . حضرت ابو سفیان و حضرت امیر معاویہ کو.mp4",
+"شیعوں کی بکواس پر تبصرہ.mp4",
+"شیعوں کی بکواسات . شھادت حضرت عثمان غنی. اماں عائشہ پاک .mp4",
+"شیعوں کی چھترول اشعار میں.mp4",
+"شیعہ کا معنی .mp4",
+"شیعہ کا پوسٹ مارٹم علامہ اشرف سیالوی.mp4",
+"شیعہ کتا آصف علوی کی بکواس .mp4",
+"شیعہ کھانے میں تھوک ڈال کر دیتے ہیں.mp4",
+"شیعہ کی بکواس . اللہ تعالی کی بندگی ...mp4",
+"شیعہ کی بکواس . حضرت ابوبکر صدیق رضی اللہ تعالی عنہ بارے.mp4",
+"شیعہ کی بکواس .mp4",
+"شیعہ کی خدا کی شان میں گستاخی .mp4",
+"شیعہ کی گستاخی .mp4",
+"شیعہ کے کفریات.mp4",
+"ڈھولوں کی تھاپ پہ زنجیر زنی.mp4"
+];
+
+const container = document.getElementById("videos");
+
+videos.forEach(function(filename, index) {
+  const card = document.createElement("div");
+  card.className = "video-card";
+
+  const title = document.createElement("h3");
+  title.textContent = (index + 1) + "۔ " + filename.replace(/\.mp4$/i, "");
+
+  const link = document.createElement("a");
+  link.className = "btn";
+  link.textContent = "▶ ویڈیو دیکھیں / ڈاؤن لوڈ کریں";
+  link.href = folder + encodeURIComponent(filename);
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+
+  card.appendChild(title);
+  card.appendChild(link);
+  container.appendChild(card);
+});
+</script>
+
+</body>
+</html>
