@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>انجینیئر مرزا کے متعلق بیانات | کامل اسلام</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:15px;background:#170b16;color:white;font-family:'Noto Nastaliq Urdu',serif;text-align:center;line-height:2.2}
+header{background:linear-gradient(140deg,#31051f,#650b43,#31051f);border:2px solid #e8b94e;border-radius:14px;padding:18px 10px;margin-bottom:22px}
+h1{color:#ffe6a0;font-size:25px}
+.video-list{max-width:750px;margin:auto;display:grid;gap:13px}
+.video-card{background:#53083f;border:1px solid #d9a638;border-radius:12px;padding:15px}
+.video-card h3{color:#fff0b4;font-size:17px;margin:0 0 10px}
+.btn{display:inline-block;background:linear-gradient(135deg,#fff0b1,#d9a638);color:#381329;padding:5px 18px;border-radius:7px;text-decoration:none;font-weight:bold}
+.back{margin-top:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>انجینیئر مرزا کے متعلق بیانات</h1>
+<p>تمام ویڈیو بیانات</p>
+</header>
+
+<div class="video-list" id="videos"></div>
+
+<a class="btn back" href="index.html">واپس مرکزی صفحہ</a>
+
+<script>
+const folder = "https://archive.org/download/fekr-e-islam/";
+
+const files = [
+"VID-20240523-WA0015.mp4",
+"VID-20240523-WA0022.mp4",
+"VID-20240601-WA0048.mp4",
+"VID-20240622-WA0006.mp4",
+"VID-20240701-WA0078.mp4",
+"VID-20240718-WA0065.mp4",
+"VID-20240801-WA0100.mp4",
+"VID-20241014-WA0009.mp4",
+"VID-20241016-WA0080.mp4",
+"VID-20241031-WA0014.mp4",
+"VID-20241107-WA0016.mp4",
+"VID-20241112-WA0013.mp4",
+"VID-20241115-WA0047.mp4",
+"VID-20241119-WA0020.mp4",
+"VID-20241123-WA0080.mp4",
+"VID-20241123-WA0091.mp4",
+"VID-20241211-WA0075.mp4",
+"VID-20241214-WA0082.mp4",
+"VID-20250113-WA0041.mp4",
+"مرزا 1.mp4",
+"مرزا 2.mp4",
+"مرزا 3.mp4",
+"مرزا 4.mp4",
+"مرزا 5.mp4",
+"مرزا 6.mp4",
+"مرزا 7.mp4",
+"مرزا 8.mp4",
+"مرزا 9.mp4",
+"مرزا 10.mp4",
+"مرزا 11.mp4",
+"مرزا 12.mp4",
+"مرزا 13.mp4",
+"مرزا 14.mp4",
+"مرزا 15.mp4",
+"مرزا 16.mp4",
+"مرزا 17.mp4",
+"مرزا 18.mp4",
+"مرزا 19.mp4",
+"مرزا 20.mp4",
+"مرزا 21.mp4",
+"مرزا 22.mp4",
+"مرزا۔۔.mp4"
+];
+
+const container = document.getElementById("videos");
+
+files.forEach(function(filename,index){
+  const card = document.createElement("div");
+  card.className = "video-card";
+
+  const title = document.createElement("h3");
+  title.textContent = "انجینیئر مرزا کے متعلق بیان نمبر " + (index + 1);
+
+  const link = document.createElement("a");
+  link.className = "btn";
+  link.textContent = "▶ ویڈیو دیکھیں / ڈاؤن لوڈ کریں";
+  link.href = folder + encodeURIComponent(filename);
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+
+  card.appendChild(title);
+  card.appendChild(link);
+  container.appendChild(card);
+});
+</script>
+
+</body>
+</html>
