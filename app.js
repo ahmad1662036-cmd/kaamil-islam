@@ -1,4 +1,3 @@
-
 function hideAllSections() {
   document.getElementById("home-section").classList.add("hidden");
   document.getElementById("video-section").classList.add("hidden");
@@ -6,9 +5,17 @@ function hideAllSections() {
   document.getElementById("references-section").classList.add("hidden");
 }
 
+function clearPageHash() {
+  if (window.location.hash) {
+    history.replaceState(null, "", window.location.pathname + window.location.search);
+  }
+}
+
 function showHome() {
   hideAllSections();
   document.getElementById("home-section").classList.remove("hidden");
+  clearPageHash();
+  window.scrollTo(0, 0);
 }
 
 function showReferenceSection() {
@@ -62,7 +69,6 @@ async function loadScholars() {
       card.appendChild(button);
       container.appendChild(card);
     });
-
   } catch (error) {
     console.error(error);
     container.textContent = "علماء کی فہرست لوڈ نہیں ہو سکی۔ دوبارہ کوشش کریں۔";
@@ -113,13 +119,18 @@ function addVideoLink(container, title, url) {
   container.appendChild(card);
 }
 
-// شیئر کیے گئے لنک کے مطابق متعلقہ سیکشن کھولیں
+// ہر نئی لوڈنگ یا ریفریش پر ہمیشہ مرکزی صفحہ کھلے
 window.addEventListener("DOMContentLoaded", function() {
-  if (window.location.hash === "#video-section") {
-    showVideoSection();
-  } else if (window.location.hash === "#references-section") {
-    showReferenceSection();
-  } else {
+  clearPageHash();
+  showHome();
+  window.scrollTo(0, 0);
+});
+
+// اگر براؤزر محفوظ شدہ صفحہ واپس کھولے تب بھی مرکزی صفحہ دکھائیں
+window.addEventListener("pageshow", function(event) {
+  if (event.persisted) {
+    clearPageHash();
     showHome();
+    window.scrollTo(0, 0);
   }
 });
