@@ -6,7 +6,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <meta name="google-site-verification" content="DdPEOUknTrnvORvHHFlR-HtGSNu8rGbrIWfxVIW2xXM" />
-
 <title>کامل اسلام | مرکزِ فیضانِ اسلام</title>
 <meta name="description" content="کامل اسلام، مرکز فیضان اسلام، آڈیو بیانات، ویڈیو خطابات اور حوالہ جات">
 <meta name="keywords" content="کامل اسلام, Kamil Islam, آڈیو بیانات, ویڈیو بیانات, علماء کرام, نعت, منقبت">
@@ -56,7 +55,6 @@ margin:9px 0
 
 .site-name{color:#ffdf91;font-size:23px;margin:15px 0 8px}
 .tagline{line-height:2.2;font-size:15px;margin:8px 0 0}
-
 main{max-width:1000px;margin:auto;padding:22px 15px}
 
 .quran-mahal{
@@ -118,27 +116,66 @@ gap:18px;
 margin:20px 0
 }
 
+/* مرکزی کارڈز: نیا سبز اور سنہری ڈیزائن */
 .main-card{
+position:relative;
+isolation:isolate;
+overflow:hidden;
 display:block;
 min-height:230px;
 padding:48px 35px;
-background-color:#610e30;
-background-image:url('./naqsha-markazi.png');
-background-size:100% 100%;
-background-position:center;
-background-repeat:no-repeat;
+background:linear-gradient(145deg,#063d32,#08745a,#064536);
 color:white;
 text-decoration:none;
-border:none;
-border-radius:0;
-box-shadow:none;
+border:2px solid #c9a44e;
+border-radius:20px;
+box-shadow:0 8px 24px #0007, inset 0 0 22px #d9b65a22;
 cursor:pointer;
 font:inherit;
-text-shadow:0 2px 5px #250015;
+text-shadow:0 2px 5px #00251c;
 transition:transform .3s ease,filter .3s ease
 }
 
-.main-card:hover{transform:translateY(-5px);filter:brightness(1.15)}
+/* کونوں کے گرد گھومتی سنہری روشنی */
+.main-card::before{
+content:"";
+position:absolute;
+z-index:-2;
+width:220%;
+height:220%;
+top:-60%;
+left:-60%;
+background:conic-gradient(
+transparent 0deg,
+transparent 245deg,
+#f7dc83 275deg,
+#fff4bd 290deg,
+#d4a63e 305deg,
+transparent 330deg
+);
+animation:goldenLight 5s linear infinite
+}
+
+/* اندرونی پس منظر */
+.main-card::after{
+content:"";
+position:absolute;
+z-index:-1;
+inset:3px;
+border-radius:16px;
+background:linear-gradient(145deg,#064638,#08745a,#073c32)
+}
+
+@keyframes goldenLight{
+from{transform:rotate(0deg)}
+to{transform:rotate(360deg)}
+}
+
+.main-card:hover{
+transform:translateY(-5px);
+filter:brightness(1.18)
+}
+
 .main-card .icon{font-size:42px;font-family:Arial,sans-serif}
 .main-card h2{margin:12px 0;color:#ffe49b}
 .main-card p{line-height:2.1;color:#fff}
@@ -222,6 +259,7 @@ line-height:2.5
 }
 
 .site-signature .dua-line{font-size:16px;color:#f5d99b}
+
 .site-signature .owner-name{
 font-size:22px;
 font-weight:700;
@@ -254,7 +292,6 @@ main{padding:17px 10px}
 </head>
 
 <body>
-
 <header class="site-header">
 <h1>کامل اسلام</h1>
 <div class="english-title">KAMIL ISLAM</div>
