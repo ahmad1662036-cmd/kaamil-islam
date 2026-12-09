@@ -115,7 +115,8 @@ text-shadow:0 2px 5px #00251c;
 transition:transform .3s ease,filter .3s ease
 }
 
-.main-card::before{
+.main-card::before,
+.reference-item::before{
 content:"";
 position:absolute;
 z-index:-2;
@@ -245,8 +246,37 @@ margin:15px 0
 border-radius:36px;
 border:2px solid #d8b653;
 }
-.reference-item{padding:22px 18px}
-.reference-item:hover{filter:brightness(1.15)}
+
+/* چاروں حوالہ جاتی ڈبوں کی سنہری پٹی اور گھومتی روشنی */
+#references-section .reference-item{
+position:relative;
+isolation:isolate;
+overflow:hidden;
+border:2px solid #d8b653;
+border-radius:36px;
+background:#53083f;
+padding:22px 18px;
+transition:transform .3s ease,filter .3s ease
+}
+
+#references-section .reference-item::after{
+content:"";
+position:absolute;
+z-index:-1;
+inset:6px;
+border-radius:29px;
+background-color:#53083f;
+background-image:url('./naqsha-patti.png');
+background-size:100% 100%;
+background-position:center;
+background-repeat:no-repeat
+}
+
+#references-section .reference-item:hover{
+transform:translateY(-3px);
+filter:brightness(1.16)
+}
+
 .reference-item h3{margin:0 0 12px}
 .reference-item .btn{margin-top:8px}
 
@@ -289,6 +319,7 @@ main{padding:17px 10px}
 .site-signature .owner-name{font-size:19px}
 .reference-item{padding:20px 12px}
 #references-section .scholar-card{border-radius:36px}
+#references-section .reference-item::after{border-radius:29px}
 .isale-sawab p{font-size:14px}
 }
 </style>
