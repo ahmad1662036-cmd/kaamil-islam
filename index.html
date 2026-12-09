@@ -90,25 +90,25 @@ color:#fff0c4
 
 .grid-container{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-gap:14px;
-max-width:850px;
+grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:13px;
+max-width:800px;
 margin:20px auto
 }
 
-/* مرکزی کارڈز */
+/* چھوٹے اور زیادہ گول مرکزی ڈبے */
 .main-card{
 position:relative;
 isolation:isolate;
 overflow:hidden;
 display:block;
-min-height:115px;
-padding:7px 12px;
+min-height:95px;
+padding:4px 10px;
 background:linear-gradient(145deg,#063d32,#08745a,#064536);
 color:white;
 text-decoration:none;
 border:2px solid #d8b653;
-border-radius:28px;
+border-radius:38px;
 box-shadow:0 8px 24px #0007,inset 0 0 22px #d9b65a22;
 cursor:pointer;
 font:inherit;
@@ -155,13 +155,13 @@ transparent 360deg
 animation:colorLight 6s linear infinite
 }
 
-/* اندرونی کنارہ */
+/* اندرونی گول کنارہ */
 .main-card::after{
 content:"";
 position:absolute;
 z-index:-1;
 inset:6px;
-border-radius:22px;
+border-radius:32px;
 background:linear-gradient(145deg,#064638,#08745a,#073c32)
 }
 
@@ -174,18 +174,18 @@ to{transform:rotate(360deg)}
 transform:translateY(-3px);
 filter:brightness(1.18)
 }
-.main-card .icon{font-size:30px;font-family:Arial,sans-serif}
-.main-card h2{margin:3px 0;color:#ffe49b;font-size:20px}
-.main-card p{line-height:1.8;color:#fff;margin:2px 0 5px;font-size:13px}
+.main-card .icon{font-size:27px;font-family:Arial,sans-serif}
+.main-card h2{margin:1px 0;color:#ffe49b;font-size:18px}
+.main-card p{line-height:1.6;color:#fff;margin:0 0 3px;font-size:12px}
 
 .btn{
 display:inline-block;
-padding:5px 15px;
+padding:4px 13px;
 color:#381329;
 background:linear-gradient(135deg,#fff0b1,#d9a638);
 border:1px solid #fff0b1;
-border-radius:8px;
-font-size:13px;
+border-radius:12px;
+font-size:12px;
 font-weight:bold;
 text-shadow:none;
 line-height:2;
@@ -194,33 +194,36 @@ cursor:pointer
 }
 .hidden{display:none!important}
 .section-header{margin:20px 0;line-height:2.2}
-.section-header h2{color:#ffe0a0}
+.section-header h2{color:#76501c}
 .back-btn{
 padding:9px 20px;
 color:#381329;
 background:linear-gradient(135deg,#fff0b1,#d9a638);
 border:1px solid #fff0b1;
-border-radius:8px;
+border-radius:15px;
 cursor:pointer;
 font-size:14px;
 font-weight:bold
 }
 .scholars-container{display:grid;gap:15px;margin-top:20px}
+
+/* علماء اور حوالہ جات کے ڈبے */
 .scholar-card{
 display:block;
-min-height:125px;
+min-height:115px;
 background-color:#53083f;
 background-image:url('./naqsha-patti.png');
 background-size:100% 100%;
 background-position:center;
 background-repeat:no-repeat;
-border:none;
-border-radius:0;
-padding:35px 45px;
+border:2px solid #d8b653;
+border-radius:30px;
+padding:30px 25px;
 text-align:center;
-box-shadow:none;
+box-shadow:0 5px 16px #0002;
 color:white;
-text-decoration:none
+text-decoration:none;
+overflow:hidden
 }
 .scholar-card h3{
 color:#fff0b4;
@@ -235,7 +238,19 @@ line-height:2.2;
 overflow-wrap:anywhere;
 text-shadow:0 2px 5px #25001d
 }
-.reference-item{padding:25px 20px}
+
+/* حوالہ جات کا کریم پس منظر اور گول ڈبے */
+#references-section{
+background:#fff4d9;
+padding:18px 12px;
+border-radius:30px;
+margin:15px 0
+}
+#references-section .scholar-card{
+border-radius:36px;
+border:2px solid #d8b653;
+}
+.reference-item{padding:22px 18px}
 .reference-item:hover{filter:brightness(1.15)}
 .reference-item h3{margin:0 0 12px}
 .reference-item .btn{margin-top:8px}
@@ -268,15 +283,17 @@ border-top:2px solid #c5a45a
 .site-name{font-size:20px}
 .tagline{font-size:13px}
 main{padding:17px 10px}
-.grid-container{grid-template-columns:1fr;gap:12px}
-.main-card{min-height:110px;padding:7px 10px}
-.main-card .icon{font-size:27px}
-.main-card h2{font-size:18px}
-.main-card p{font-size:12px}
-.scholar-card{min-height:115px;padding:30px 25px}
+.grid-container{grid-template-columns:1fr;gap:10px;max-width:320px}
+.main-card{min-height:90px;padding:3px 9px;border-radius:38px}
+.main-card .icon{font-size:25px}
+.main-card h2{font-size:17px}
+.main-card p{font-size:11px}
+.main-card::after{border-radius:32px}
+.scholar-card{min-height:105px;padding:25px 18px;border-radius:30px}
 .astana-image{width:min(100%,270px)}
 .site-signature .owner-name{font-size:19px}
-.reference-item{padding:22px 12px}
+.reference-item{padding:20px 12px}
+#references-section .scholar-card{border-radius:36px}
 .isale-sawab p{font-size:14px}
 }
 </style>
