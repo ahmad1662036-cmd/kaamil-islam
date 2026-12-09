@@ -5,29 +5,130 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>تحریک لبیک کے متعلق بیانات | کامل اسلام</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;padding:15px;background:#170b16;color:white;font-family:'Noto Nastaliq Urdu',serif;text-align:center;line-height:2.2}
-header{background:linear-gradient(140deg,#31051f,#650b43,#31051f);border:2px solid #e8b94e;border-radius:14px;padding:18px 10px;margin-bottom:22px}
-h1{color:#ffe6a0;font-size:25px}
-.video-list{max-width:750px;margin:auto;display:grid;gap:13px}
-.video-card{background:#53083f;border:1px solid #d9a638;border-radius:12px;padding:15px}
-.video-card h3{color:#fff0b4;font-size:17px;margin:0 0 10px}
-.btn{display:inline-block;background:linear-gradient(135deg,#fff0b1,#d9a638);color:#381329;padding:5px 18px;border-radius:7px;text-decoration:none;font-weight:bold}
-.back{margin-top:25px}
+
+body{
+    margin:0;
+    padding:15px;
+    background:#fff4d9;
+    color:#3d3024;
+    font-family:'Noto Nastaliq Urdu',serif;
+    text-align:center;
+    line-height:2.2;
+}
+
+header{
+    max-width:850px;
+    margin:10px auto 22px;
+    background:linear-gradient(140deg,#31051f,#650b43,#31051f);
+    border:3px solid #e8b94e;
+    border-radius:20px;
+    padding:18px 12px;
+    box-shadow:0 5px 18px #0003;
+}
+
+h1{
+    color:#ffe6a0;
+    font-size:25px;
+    margin:0;
+    line-height:2.1;
+}
+
+header p{
+    color:#fff0c4;
+    margin:5px 0 0;
+    font-size:14px;
+}
+
+.video-list{
+    max-width:950px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.video-card{
+    background:linear-gradient(145deg,#31051f,#650b43,#31051f);
+    border:2px solid #d8b653;
+    border-radius:25px;
+    padding:15px 12px;
+    min-height:105px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 4px 12px #0002;
+}
+
+.video-card h3{
+    color:#fff0b4;
+    font-size:16px;
+    margin:0 0 10px;
+    line-height:2.1;
+}
+
+.btn{
+    display:inline-block;
+    background:linear-gradient(135deg,#fff0b1,#d9a638);
+    color:#381329;
+    padding:5px 18px;
+    border:1px solid #fff0b1;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:13px;
+    line-height:2;
+}
+
+.btn:active{
+    transform:scale(.97);
+}
+
+.back{
+    margin:25px auto 10px;
+}
+
+footer{
+    max-width:850px;
+    margin:25px auto 5px;
+    padding:15px 10px;
+    color:#5a4630;
+    border-top:1px solid #d8b653;
+    font-size:13px;
+}
+
+@media(max-width:550px){
+    body{padding:10px}
+    h1{font-size:21px}
+    .video-list{grid-template-columns:1fr;gap:12px}
+    .video-card{min-height:95px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
 <h1>تحریک لبیک کے متعلق بیانات</h1>
-<p>تمام ویڈیو بیانات</p>
+<p>کامل اسلام — تمام ویڈیو بیانات</p>
 </header>
 
 <div class="video-list" id="videos"></div>
 
 <a class="btn back" href="index.html">واپس مرکزی صفحہ</a>
+
+<footer>
+کامل اسلام — مرکزِ فیضانِ اسلام
+<br>
+آپ کی دعاؤں کا طلبگار بندہ
+<br>
+حقیر محمد عدنان چشتی
+</footer>
 
 <script>
 const folder = "https://archive.org/download/ark-islamic_202607/";
@@ -114,24 +215,24 @@ const files = [
 const container = document.getElementById("videos");
 
 files.forEach(function(filename,index){
-  const card = document.createElement("div");
-  card.className = "video-card";
+    const card = document.createElement("div");
+    card.className = "video-card";
 
-  const title = document.createElement("h3");
-  title.textContent = filename.startsWith("VID-")
-    ? "تحریک لبیک کے متعلق بیان نمبر " + (index + 1)
-    : filename.replace(/\.mp4$/i,"");
+    const title = document.createElement("h3");
+    title.textContent = filename.startsWith("VID-")
+        ? "تحریک لبیک کے متعلق بیان نمبر " + (index + 1)
+        : filename.replace(/\.mp4$/i,"");
 
-  const link = document.createElement("a");
-  link.className = "btn";
-  link.textContent = "▶ ویڈیو دیکھیں / ڈاؤن لوڈ کریں";
-  link.href = folder + encodeURIComponent(filename);
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
+    const link = document.createElement("a");
+    link.className = "btn";
+    link.textContent = "▶ ویڈیو دیکھیں / ڈاؤن لوڈ کریں";
+    link.href = folder + encodeURIComponent(filename);
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
 
-  card.appendChild(title);
-  card.appendChild(link);
-  container.appendChild(card);
+    card.appendChild(title);
+    card.appendChild(link);
+    container.appendChild(card);
 });
 </script>
 
