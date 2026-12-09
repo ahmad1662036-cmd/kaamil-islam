@@ -4,74 +4,151 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ردِ روافض — ویڈیو بیانات</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+<title>ردِ روافض | کامل اسلام</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  padding: 15px;
-  background: #170b16;
-  color: white;
-  font-family: 'Noto Nastaliq Urdu', serif;
-  text-align: center;
-  line-height: 2.2;
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    padding:15px;
+    direction:rtl;
+    text-align:center;
+    font-family:'Noto Nastaliq Urdu',serif;
+    background:#fff4d9;
+    color:#3d3024;
+    line-height:2.2;
 }
-header {
-  background: linear-gradient(140deg,#31051f,#650b43,#31051f);
-  border: 2px solid #e8b94e;
-  border-radius: 14px;
-  padding: 18px 10px;
-  margin-bottom: 22px;
+
+header{
+    max-width:850px;
+    margin:10px auto 25px;
+    padding:22px 15px;
+    background:linear-gradient(140deg,#31051f,#650b43,#31051f);
+    border:3px solid #e8b94e;
+    border-radius:20px;
+    color:#ffe6a0;
+    box-shadow:0 5px 18px #0003;
 }
-h1 { color: #ffe6a0; font-size: 27px; }
-.video-list {
-  max-width: 750px;
-  margin: auto;
-  display: grid;
-  gap: 13px;
+
+header h1{
+    margin:0;
+    font-size:25px;
+    color:#ffe6a0;
+    line-height:2.1;
 }
-.video-card {
-  background: #53083f;
-  border: 1px solid #d9a638;
-  border-radius: 12px;
-  padding: 15px;
+
+header p{
+    margin:5px 0 0;
+    color:#fff0c4;
+    font-size:14px;
 }
-.video-card h3 {
-  color: #fff0b4;
-  font-size: 17px;
-  margin: 0 0 10px;
+
+.back-button{
+    display:inline-block;
+    margin:5px auto 20px;
+    padding:7px 20px;
+    background:linear-gradient(135deg,#fff0b1,#d9a638);
+    color:#381329;
+    border:1px solid #b88b31;
+    border-radius:14px;
+    text-decoration:none;
+    font-family:inherit;
+    font-size:14px;
+    font-weight:bold;
 }
-.btn {
-  display: inline-block;
-  background: linear-gradient(135deg,#fff0b1,#d9a638);
-  color: #381329;
-  padding: 5px 18px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
+
+.video-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    max-width:950px;
+    margin:0 auto;
 }
-.back {
-  display: inline-block;
-  margin-top: 25px;
+
+.video-card{
+    padding:15px 12px;
+    min-height:105px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(145deg,#31051f,#650b43,#31051f);
+    border:2px solid #d8b653;
+    border-radius:25px;
+    color:#fff0c4;
+    box-shadow:0 4px 12px #0002;
+}
+
+.video-card h3{
+    margin:0 0 10px;
+    color:#ffe6a0;
+    font-size:16px;
+    line-height:2.1;
+}
+
+.watch-button{
+    display:inline-block;
+    padding:5px 17px;
+    border-radius:12px;
+    border:1px solid #fff0b1;
+    background:linear-gradient(135deg,#fff0b1,#d9a638);
+    color:#381329;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:bold;
+    line-height:2;
+}
+
+.watch-button:active,
+.back-button:active{
+    transform:scale(.97);
+}
+
+footer{
+    margin:30px auto 5px;
+    padding:15px 10px;
+    color:#5a4630;
+    border-top:1px solid #d8b653;
+    font-size:13px;
+}
+
+@media(max-width:550px){
+    body{padding:10px}
+    header h1{font-size:21px}
+    .video-list{grid-template-columns:1fr;gap:12px}
+    .video-card{min-height:95px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <h1>ردِ روافض</h1>
-  <p>تمام ویڈیو بیانات</p>
+    <h1>ردِ روافض</h1>
+    <p>کامل اسلام — مرکزِ فیضانِ اسلام</p>
 </header>
 
-<div class="video-list" id="videos"></div>
+<a class="back-button" href="index.html">مرکزی صفحہ پر واپس جائیں</a>
 
-<a class="btn back" href="index.html">واپس مرکزی صفحہ</a>
+<div id="video-list" class="video-list"></div>
+
+<footer>
+    کامل اسلام — مرکزِ فیضانِ اسلام
+    <br>
+    آپ کی دعاؤں کا طلبگار بندہ
+    <br>
+    حقیر محمد عدنان چشتی
+</footer>
 
 <script>
 const folder = "https://archive.org/download/20261005_20261005_1922/";
 
-const videos = [
+const files = [
 "ایک شعیہ نے بی بی فاطمہ رضی اللہ عنہ کا واقعہ جھوٹا ہونے کی تصدیق کر دی.mp4",
 "حضور صلی اللہ علیہ وسلم کی چار بیٹیاں شیوں کی کتب سے حوالہ.mp4",
 "رافضیت خارجیت اور سنیت کا تعارف.mp4",
@@ -108,25 +185,26 @@ const videos = [
 "ڈھولوں کی تھاپ پہ زنجیر زنی.mp4"
 ];
 
-const container = document.getElementById("videos");
+const videoList = document.getElementById("video-list");
 
-videos.forEach(function(filename, index) {
-  const card = document.createElement("div");
-  card.className = "video-card";
+files.forEach((filename,index)=>{
+    const card = document.createElement("div");
+    card.className = "video-card";
 
-  const title = document.createElement("h3");
-  title.textContent = (index + 1) + "۔ " + filename.replace(/\.mp4$/i, "");
+    const title = document.createElement("h3");
+    title.textContent = "ردِ روافض — بیان نمبر " + (index + 1) +
+        " — " + filename.replace(/\.mp4$/i,"");
 
-  const link = document.createElement("a");
-  link.className = "btn";
-  link.textContent = "▶ ویڈیو دیکھیں / ڈاؤن لوڈ کریں";
-  link.href = folder + encodeURIComponent(filename);
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
+    const button = document.createElement("a");
+    button.className = "watch-button";
+    button.textContent = "ویڈیو دیکھیں";
+    button.href = folder + encodeURIComponent(filename);
+    button.target = "_blank";
+    button.rel = "noopener noreferrer";
 
-  card.appendChild(title);
-  card.appendChild(link);
-  container.appendChild(card);
+    card.appendChild(title);
+    card.appendChild(button);
+    videoList.appendChild(card);
 });
 </script>
 
