@@ -20,8 +20,8 @@ margin:0;
 font-family:'Noto Nastaliq Urdu',serif;
 direction:rtl;
 text-align:center;
-color:#fff;
-background:#170b16;
+color:#3d3024;
+background:#fff4d9;
 line-height:2.1
 }
 button{font-family:inherit}
@@ -90,9 +90,10 @@ color:#fff0c4
 
 .grid-container{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:18px;
-margin:20px 0
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:14px;
+max-width:850px;
+margin:20px auto
 }
 
 /* مرکزی کارڈز */
@@ -101,13 +102,13 @@ position:relative;
 isolation:isolate;
 overflow:hidden;
 display:block;
-min-height:135px;
-padding:10px 20px;
+min-height:115px;
+padding:7px 12px;
 background:linear-gradient(145deg,#063d32,#08745a,#064536);
 color:white;
 text-decoration:none;
 border:2px solid #d8b653;
-border-radius:20px;
+border-radius:28px;
 box-shadow:0 8px 24px #0007,inset 0 0 22px #d9b65a22;
 cursor:pointer;
 font:inherit;
@@ -154,13 +155,13 @@ transparent 360deg
 animation:colorLight 6s linear infinite
 }
 
-/* موٹا اور صاف اندرونی کنارہ */
+/* اندرونی کنارہ */
 .main-card::after{
 content:"";
 position:absolute;
 z-index:-1;
 inset:6px;
-border-radius:14px;
+border-radius:22px;
 background:linear-gradient(145deg,#064638,#08745a,#073c32)
 }
 
@@ -256,8 +257,8 @@ text-shadow:0 2px 8px #000
 }
 footer{
 padding:18px 12px;
-background:#170b16;
-color:#ffe2a0;
+background:#fff4d9;
+color:#5a4630;
 line-height:2.2;
 border-top:2px solid #c5a45a
 }
@@ -268,9 +269,9 @@ border-top:2px solid #c5a45a
 .tagline{font-size:13px}
 main{padding:17px 10px}
 .grid-container{grid-template-columns:1fr;gap:12px}
-.main-card{min-height:130px;padding:9px 16px}
-.main-card .icon{font-size:28px}
-.main-card h2{font-size:19px}
+.main-card{min-height:110px;padding:7px 10px}
+.main-card .icon{font-size:27px}
+.main-card h2{font-size:18px}
 .main-card p{font-size:12px}
 .scholar-card{min-height:115px;padding:30px 25px}
 .astana-image{width:min(100%,270px)}
