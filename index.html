@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
@@ -9,6 +8,10 @@
 <meta name="description" content="کامل اسلام، قرآن و سنت کے علمی، روحانی اور اصلاحی پیغامات کا مرکز">
 <meta name="keywords" content="کامل اسلام, Kamil Islam, آڈیو بیانات, ویڈیو بیانات, علماء کرام">
 <meta name="robots" content="index,follow">
+
+<link rel="icon" type="image/png" href="./kamil-islam-logo.png">
+<link rel="apple-touch-icon" href="./kamil-islam-logo.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,25 +30,21 @@ line-height:2.1
 button{font-family:inherit}
 .site-header{
 color:white;
-padding:35px 15px 28px;
+padding:22px 15px 28px;
 background:linear-gradient(140deg,#31051f,#650b43,#31051f);
 border-bottom:5px solid #e8b94e;
 box-shadow:0 5px 20px #0008
 }
-.site-header h1{
-margin:0;
-color:#ffe6a0;
-font-size:38px;
-text-shadow:0 2px 8px #000
+.header-logo{
+display:block;
+width:min(100%,520px);
+height:auto;
+max-height:300px;
+object-fit:contain;
+margin:0 auto 12px;
+border-radius:12px
 }
-.english-title{
-direction:ltr;
-letter-spacing:3px;
-font-family:Arial,sans-serif;
-font-size:20px;
-margin:9px 0
-}
-.site-name{color:#ffdf91;font-size:23px;margin:15px 0 8px}
+.site-name{color:#ffdf91;font-size:23px;margin:10px 0 8px}
 .tagline{line-height:2.2;font-size:15px;margin:8px 0 0}
 main{max-width:1000px;margin:auto;padding:22px 15px}
 
@@ -247,7 +246,6 @@ border-radius:36px;
 border:2px solid #d8b653;
 }
 
-/* چاروں حوالہ جاتی ڈبوں کی سنہری پٹی اور گھومتی روشنی */
 #references-section .reference-item{
 position:relative;
 isolation:isolate;
@@ -304,7 +302,7 @@ border-top:2px solid #c5a45a
 }
 
 @media(max-width:500px){
-.site-header h1{font-size:31px}
+.header-logo{max-height:230px}
 .site-name{font-size:20px}
 .tagline{font-size:13px}
 main{padding:17px 10px}
@@ -327,8 +325,7 @@ main{padding:17px 10px}
 
 <body>
 <header class="site-header">
-<h1>کامل اسلام</h1>
-<div class="english-title">KAMIL ISLAM</div>
+<img class="header-logo" src="./kamil-islam-logo.png" alt="کامل اسلام لوگو">
 <div class="site-name">مرکزِ فیضانِ اسلام</div>
 <p class="tagline">قرآن و سنت کے علمی، روحانی اور اصلاحی پیغامات کا مرکز</p>
 </header>
@@ -426,7 +423,7 @@ main{padding:17px 10px}
 </div>
 
 <footer>
-<strong>کامل اسلام — مرکزِ فیضانِ اسلام</strong>
+<strong>کامل اسلام فکراسلام — مرکزِ فیضانِ اسلام</strong>
 <br>
 جملہ حقوق محفوظ ہیں © 2026
 </footer>
