@@ -1,13 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>مرکزی ویب سائٹ | فکرِ اسلام</title>
-  <!-- جمیل نوری نستعلیق یا گوگل نستعلیق فونٹ -->
+  <title>فکرِ اسلام | مرکزی ویب سائٹ</title>
+
+  <meta http-equiv="refresh" content="3;url=https://fekreislam.github.io/">
+
   <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
-  
+
   <style>
     * {
       box-sizing: border-box;
@@ -25,92 +26,52 @@
       padding: 20px;
     }
 
-    /* پریمیم جامنی کارڈ ڈیزائن */
     .fi-portal-card {
-      position: relative;
       width: 100%;
       max-width: 680px;
       background: linear-gradient(145deg, #2e0854 0%, #4b0082 55%, #6a0dad 100%);
       border-radius: 24px;
       padding: 45px 30px;
       text-align: center;
-      color: #ffffff;
-      box-shadow: 0 20px 45px rgba(75, 0, 130, 0.35), 
-                  inset 0 1px 1px rgba(255, 255, 255, 0.25);
+      color: white;
+      box-shadow: 0 20px 45px rgba(75, 0, 130, 0.35);
       border: 1px solid rgba(216, 180, 254, 0.3);
-      overflow: hidden;
     }
 
-    /* پس منظر میں ہلکی روشنی کا اثر */
-    .fi-portal-card::before {
-      content: "";
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: radial-gradient(circle, rgba(216, 180, 254, 0.12) 0%, transparent 60%);
-      pointer-events: none;
-    }
-
-    /* اوپری بیج */
     .fi-badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      background: rgba(255,255,255,0.14);
       color: #f3e8ff;
       padding: 6px 22px;
       border-radius: 50px;
       font-size: 14px;
-      border: 1px solid rgba(255, 255, 255, 0.25);
       margin-bottom: 22px;
-      letter-spacing: 0.5px;
     }
 
-    /* مرکزی پروفیشنل جملہ */
     .fi-heading {
       font-size: 24px;
       line-height: 2.1;
       font-weight: 700;
-      color: #ffffff;
       margin-bottom: 14px;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
     }
 
     .fi-subtext {
       font-size: 16px;
       line-height: 2.1;
       color: #e9d5ff;
-      margin-bottom: 35px;
-      max-width: 560px;
-      margin-left: auto;
-      margin-right: auto;
+      margin-bottom: 25px;
     }
 
-    /* بڑا اور پریمیم ہائپر لنک بٹن */
     .fi-main-link {
       display: inline-flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
       text-decoration: none;
-      background: linear-gradient(135deg, #ffffff 0%, #f3e8ff 100%);
+      background: linear-gradient(135deg, #ffffff, #f3e8ff);
       color: #3b0764;
       padding: 18px 42px;
       border-radius: 18px;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3), 
-                  0 0 0 4px rgba(216, 180, 254, 0.25);
-      transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
-      position: relative;
-      z-index: 2;
-    }
-
-    .fi-main-link:hover {
-      transform: translateY(-4px) scale(1.02);
-      background: #ffffff;
-      box-shadow: 0 18px 38px rgba(0, 0, 0, 0.4), 
-                  0 0 0 6px rgba(233, 213, 255, 0.45);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
     }
 
     .fi-link-label {
@@ -118,19 +79,22 @@
       font-weight: 600;
       color: #6b21a8;
       margin-bottom: 4px;
-      line-height: 1.8;
     }
 
     .fi-link-url {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      font-size: 26px;
+      font-family: Arial, sans-serif;
+      font-size: 24px;
       font-weight: 800;
-      color: #2e0854;
-      letter-spacing: 0.8px;
       direction: ltr;
     }
 
-    /* موبائل اسکرین کے لیے موزونیت */
+    .fi-note {
+      margin-top: 22px;
+      font-size: 14px;
+      color: #f3e8ff;
+      line-height: 2;
+    }
+
     @media (max-width: 600px) {
       .fi-portal-card {
         padding: 35px 20px;
@@ -143,7 +107,7 @@
       }
       .fi-main-link {
         width: 100%;
-        padding: 16px 20px;
+        padding: 16px 12px;
       }
       .fi-link-url {
         font-size: 21px;
@@ -151,24 +115,33 @@
     }
   </style>
 </head>
-<body>
 
+<body>
   <div class="fi-portal-card">
-    <div class="fi-badge">✦ علمی، تحقیقی و دینی ذخائر کا مرکز ✦</div>
-    
+
+    <div class="fi-badge">✦ علمی، تحقیقی اور دینی ذخائر کا مرکز ✦</div>
+
     <h2 class="fi-heading">
-      مستند علمی مقالات، صوتی بیانات اور نایاب کتب کے جامع مخزن تک رسائی کے لیے ہماری مرکزی ویب سائٹ پر تشریف لائیں
+      فکرِ اسلام — قرآن و سنت کی تعلیمات، علمی و اصلاحی بیانات اور اسلامی ذخائر کا مرکز
     </h2>
-    
+
     <p class="fi-subtext">
-      تمام علمی و تحقیقی مواد، تحریری مضامین اور ڈیجیٹل کتب خانہ ایک ہی پلیٹ فارم پر دستیاب ہے۔ مرکزی صفحے پر جانے کے لیے نیچے دیے گئے ربط پر کلک کیجیے:
+      فکرِ اسلام ایک علمی، دینی اور اصلاحی پلیٹ فارم ہے، جہاں علماء کرام کے بیانات،
+      اسلامی مضامین، آڈیو کلام، نعت و منقبت اور دیگر دینی و روحانی مواد کو ایک جگہ
+      جمع کیا جا رہا ہے۔ ہمارا مقصد مستند اسلامی تعلیمات اور علمی و روحانی فیضان
+      کو عام لوگوں تک آسانی سے پہنچانا ہے۔
     </p>
 
-    <a href="https://fekreislam.github.io" target="_blank" rel="noopener noreferrer" class="fi-main-link">
+    <a href="https://fekreislam.github.io/" class="fi-main-link">
       <span class="fi-link-label">مرکزی ویب سائٹ کھولنے کے لیے یہاں کلک کریں</span>
       <span class="fi-link-url">fekreislam.github.io</span>
     </a>
-  </div>
 
+    <p class="fi-note">
+      آپ کو چند لمحوں میں مرکزی ویب سائٹ پر منتقل کر دیا جائے گا۔
+      اگر منتقلی نہ ہو تو اوپر دیے گئے بٹن پر کلک کریں۔
+    </p>
+
+  </div>
 </body>
 </html>
