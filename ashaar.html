@@ -1,35 +1,181 @@
+
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>سابقہ کلام و اشعار | فکرِ اسلام</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;padding:18px 12px;direction:rtl;text-align:center;font-family:'Noto Nastaliq Urdu',serif;background:#fff4d9;color:#3d3024;line-height:2.1}
-header{max-width:800px;margin:0 auto 18px;padding:20px 12px;color:#fff0c4;background:linear-gradient(145deg,#350b28,#65103f,#350b28);border:2px solid #d8b653;border-radius:22px}
-header h1{color:#ffe49b;font-size:25px;margin:5px 0}
-header p{line-height:2.2;margin:5px 0}
-.back{display:inline-block;margin:0 auto 18px;padding:8px 18px;color:#381329;background:linear-gradient(135deg,#fff0b1,#d9a638);border:1px solid #d8b653;border-radius:12px;text-decoration:none}
-.folder-box{max-width:800px;margin:0 auto;padding:16px 12px;background:#f0e6fa;border:2px solid #c5a8e3;border-radius:22px;box-shadow:0 5px 16px #65418a22}
-.folder-box h2{color:#65458a;font-size:20px;margin:0 0 12px}
-.drive-link{display:block;margin:12px auto;padding:10px 12px;max-width:500px;color:#50336f;background:#e5d5f5;border:1px solid #b99bdc;border-radius:14px;text-decoration:none}
-iframe{display:block;width:100%;height:65vh;min-height:430px;border:1px solid #c9b1e5;border-radius:12px;background:white}
-.note{color:#624b78;font-size:13px;line-height:2;margin:12px 0 0}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 10px;
+  direction: rtl;
+  text-align: center;
+  font-family: 'Noto Nastaliq Urdu', serif;
+  background: #f7f0fc;
+  color: #38264c;
+  line-height: 2;
+}
+
+.header {
+  max-width: 850px;
+  margin: 0 auto 12px;
+  padding: 12px 10px;
+  background: linear-gradient(135deg,#482365,#8055a6,#482365);
+  border: 2px solid #d4b45f;
+  border-radius: 18px;
+  color: white;
+  box-shadow: 0 4px 14px #49305c30;
+}
+
+.header h1 {
+  margin: 0;
+  color: #fff0bd;
+  font-size: 25px;
+}
+
+.header p {
+  margin: 3px 0 0;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px auto 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 7px 15px;
+  background: #e8d8f5;
+  color: #50316d;
+  border: 1px solid #b99bd8;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.btn-main {
+  background: #65418a;
+  color: white;
+  border-color: #65418a;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 12px;
+  background: white;
+  border: 1px solid #d6c2e9;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #65418a18;
+}
+
+.container h2 {
+  margin: 0 0 5px;
+  color: #624181;
+  font-size: 19px;
+}
+
+.description {
+  margin: 0 0 10px;
+  color: #766587;
+  font-size: 12px;
+}
+
+.drive-list {
+  width: 100%;
+  height: 70vh;
+  min-height: 400px;
+  display: block;
+  border: 1px solid #d6c4e8;
+  border-radius: 12px;
+  background: #faf7ff;
+}
+
+.note {
+  margin: 8px 0 0;
+  color: #766587;
+  font-size: 12px;
+}
+
+@media(max-width:500px) {
+  body {
+    padding: 7px;
+  }
+
+  .header h1 {
+    font-size: 21px;
+  }
+
+  .header p {
+    font-size: 12px;
+  }
+
+  .container {
+    padding: 8px;
+  }
+
+  .drive-list {
+    height: 72vh;
+    min-height: 360px;
+  }
+}
 </style>
 </head>
+
 <body>
-<a class="back" href="index.html">واپس مرکزی صفحہ</a>
-<header>
-<h1>سابقہ کلام و اشعار</h1>
-<p>امام الغیرت مفتی محمد فضل احمد چشتی صاحب مدظلہ العالی</p>
+
+<header class="header">
+  <h1>سابقہ کلام و اشعار</h1>
+  <p>
+    امام الغیرت مفتی محمد فضل احمد چشتی صاحب مدظلہ العالی
+  </p>
 </header>
-<section class="folder-box">
-<h2>کلام و اشعار کی فہرست</h2>
-<a class="drive-link" href="https://drive.google.com/drive/folders/1wY8td1XwC9EXPzb9KhgO8sS0GrW5j1lJ" target="_blank" rel="noopener">Google Drive میں پورا فولڈر کھولیں</a>
-<iframe src="https://drive.google.com/embeddedfolderview?id=1wY8td1XwC9EXPzb9KhgO8sS0GrW5j1lJ#list" title="کلام و اشعار کا فولڈر"></iframe>
-<p class="note">اگر فہرست یہاں نظر نہ آئے تو اوپر والا بٹن دبا کر Google Drive میں فولڈر کھولیں۔</p>
-</section>
+
+<div class="buttons">
+  <a class="btn" href="index.html">
+    واپس مرکزی صفحہ
+  </a>
+
+  <a class="btn btn-main"
+     href="https://drive.google.com/drive/folders/1wY8td1XwC9EXPzb9KhgO8sS0GrW5j1lJ"
+     target="_blank"
+     rel="noopener">
+    فولڈر کھولیں
+  </a>
+</div>
+
+<main class="container">
+
+  <h2>کلام و اشعار کی فہرست</h2>
+
+  <p class="description">
+    اپنی مطلوبہ آڈیو فائل منتخب کریں۔
+  </p>
+
+  <iframe
+    class="drive-list"
+    src="https://drive.google.com/embeddedfolderview?id=1wY8td1XwC9EXPzb9KhgO8sS0GrW5j1lJ#list"
+    title="کلام و اشعار کی فہرست">
+  </iframe>
+
+  <p class="note">
+    ڈاؤن لوڈ کے لیے Google Drive میں فائل کے سامنے موجود مینو سے Download منتخب کریں۔
+  </p>
+
+</main>
+
 </body>
 </html>
