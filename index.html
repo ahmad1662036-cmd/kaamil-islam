@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
@@ -9,434 +8,127 @@
 <meta name="description" content="فکرِ اسلام، قرآن و سنت کے علمی، روحانی اور اصلاحی پیغامات کا مرکز">
 <meta name="keywords" content="فکرِ اسلام, fekre Islam, آڈیو بیانات, ویڈیو بیانات, علماء کرام">
 <meta name="robots" content="index,follow">
-
 <link rel="icon" type="image/png" href="./fekre-islam.png">
 <link rel="apple-touch-icon" href="./fekre-islam.png">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 *{box-sizing:border-box}
-body{
-margin:0;
-font-family:'Noto Nastaliq Urdu',serif;
-direction:rtl;
-text-align:center;
-color:#3d3024;
-background:#fff4d9;
-line-height:2.1
-}
+body{margin:0;font-family:'Noto Nastaliq Urdu',serif;direction:rtl;text-align:center;color:#3d3024;background:#fff4d9;line-height:2.1}
 button{font-family:inherit}
-.site-header{
-color:white;
-padding:22px 15px 28px;
-background:linear-gradient(140deg,#31051f,#650b43,#31051f);
-border-bottom:5px solid #e8b94e;
-box-shadow:0 5px 20px #0008
-}
-.header-logo{
-display:block;
-width:min(100%,520px);
-height:auto;
-max-height:300px;
-object-fit:contain;
-margin:0 auto 12px;
-border-radius:12px
-}
+.site-header{color:white;padding:22px 15px 28px;background:linear-gradient(140deg,#31051f,#650b43,#31051f);border-bottom:5px solid #e8b94e;box-shadow:0 5px 20px #0008}
+.header-logo{display:block;width:min(100%,520px);height:auto;max-height:300px;object-fit:contain;margin:0 auto 12px;border-radius:12px}
 .site-name{color:#ffdf91;font-size:23px;margin:10px 0 8px}
 .tagline{line-height:2.2;font-size:15px;margin:8px 0 0}
 main{max-width:1000px;margin:auto;padding:22px 15px}
-
-.quran-mahal{
-display:block;
-color:white;
-margin:5px 0 20px;
-padding:25px 15px;
-border:2px solid #e9bd5c;
-border-radius:18px;
-background:linear-gradient(145deg,#350b28,#65103f,#350b28);
-box-shadow:0 0 22px #d6a63c55
-}
-.astana-image{
-display:block;
-width:min(100%,310px);
-aspect-ratio:1/1;
-object-fit:contain;
-margin:0 auto 15px;
-border-radius:12px
-}
-.quran-mahal h2{
-color:#ffe3a0;
-margin:8px 0;
-font-size:26px;
-text-shadow:0 2px 5px #000
-}
+.quran-mahal{display:block;color:white;margin:5px 0 20px;padding:25px 15px;border:2px solid #e9bd5c;border-radius:18px;background:linear-gradient(145deg,#350b28,#65103f,#350b28);box-shadow:0 0 22px #d6a63c55}
+.astana-image{display:block;width:min(100%,310px);aspect-ratio:1/1;object-fit:contain;margin:0 auto 15px;border-radius:12px}
+.quran-mahal h2{color:#ffe3a0;margin:8px 0;font-size:26px;text-shadow:0 2px 5px #000}
 .quran-mahal p{margin:8px 0;line-height:2.2}
-
-.isale-sawab{
-margin:20px 0 30px;
-padding:20px 15px;
-border:2px solid #e9bd5c;
-border-radius:14px;
-background:linear-gradient(145deg,#350b28,#581039,#350b28);
-box-shadow:0 0 18px #d6a63c44;
-color:#fff0c4
-}
+.isale-sawab{margin:20px 0 30px;padding:20px 15px;border:2px solid #e9bd5c;border-radius:14px;background:linear-gradient(145deg,#350b28,#581039,#350b28);box-shadow:0 0 18px #d6a63c44;color:#fff0c4}
 .isale-sawab h2{color:#ffe49b;font-size:22px;margin:0 0 10px}
 .isale-sawab p{font-size:16px;line-height:2.4;margin:8px 0}
 .isale-sawab strong{display:block;color:#ffdf83;font-size:17px;margin-top:8px}
-
-.grid-container{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-gap:13px;
-max-width:800px;
-margin:20px auto
-}
-
-.main-card{
-position:relative;
-isolation:isolate;
-overflow:hidden;
-display:block;
-min-height:95px;
-padding:4px 10px;
-background:linear-gradient(145deg,#063d32,#08745a,#064536);
-color:white;
-text-decoration:none;
-border:2px solid #d8b653;
-border-radius:38px;
-box-shadow:0 8px 24px #0007,inset 0 0 22px #d9b65a22;
-cursor:pointer;
-font:inherit;
-text-shadow:0 2px 5px #00251c;
-transition:transform .3s ease,filter .3s ease
-}
-
-.main-card::before,
-.reference-item::before{
-content:"";
-position:absolute;
-z-index:-2;
-width:220%;
-height:220%;
-top:-60%;
-left:-60%;
-background:conic-gradient(
-transparent 0deg,
-#ffe36e 12deg,
-#ff8c42 25deg,
-transparent 38deg,
-transparent 55deg,
-#ff4fa3 68deg,
-#b66bff 82deg,
-transparent 95deg,
-transparent 115deg,
-#54e6ff 130deg,
-#258bff 145deg,
-transparent 158deg,
-transparent 180deg,
-#69f0ae 195deg,
-#d7ff70 210deg,
-transparent 225deg,
-transparent 245deg,
-#ffdf70 260deg,
-#ff6b6b 275deg,
-transparent 290deg,
-transparent 310deg,
-#8d78ff 325deg,
-#5fffe0 340deg,
-transparent 355deg,
-transparent 360deg
-);
-animation:colorLight 6s linear infinite
-}
-
-.main-card::after{
-content:"";
-position:absolute;
-z-index:-1;
-inset:6px;
-border-radius:32px;
-background:linear-gradient(145deg,#064638,#08745a,#073c32)
-}
-
-@keyframes colorLight{
-from{transform:rotate(0deg)}
-to{transform:rotate(360deg)}
-}
-
-.main-card:hover{
-transform:translateY(-3px);
-filter:brightness(1.18)
-}
+.grid-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px;max-width:800px;margin:20px auto}
+.main-card{position:relative;isolation:isolate;overflow:hidden;display:block;min-height:95px;padding:4px 10px;background:linear-gradient(145deg,#063d32,#08745a,#064536);color:white;text-decoration:none;border:2px solid #d8b653;border-radius:38px;box-shadow:0 8px 24px #0007,inset 0 0 22px #d9b65a22;cursor:pointer;font:inherit;text-shadow:0 2px 5px #00251c;transition:transform .3s ease,filter .3s ease}
+.main-card::before,.reference-item::before{content:"";position:absolute;z-index:-2;width:220%;height:220%;top:-60%;left:-60%;background:conic-gradient(transparent 0deg,#ffe36e 12deg,#ff8c42 25deg,transparent 38deg,transparent 55deg,#ff4fa3 68deg,#b66bff 82deg,transparent 95deg,transparent 115deg,#54e6ff 130deg,#258bff 145deg,transparent 158deg,transparent 180deg,#69f0ae 195deg,#d7ff70 210deg,transparent 225deg,transparent 245deg,#ffdf70 260deg,#ff6b6b 275deg,transparent 290deg,transparent 310deg,#8d78ff 325deg,#5fffe0 340deg,transparent 355deg,transparent 360deg);animation:colorLight 6s linear infinite}
+.main-card::after{content:"";position:absolute;z-index:-1;inset:6px;border-radius:32px;background:linear-gradient(145deg,#064638,#08745a,#073c32)}
+@keyframes colorLight{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.main-card:hover{transform:translateY(-3px);filter:brightness(1.18)}
 .main-card .icon{font-size:27px;font-family:Arial,sans-serif}
 .main-card h2{margin:1px 0;color:#ffe49b;font-size:18px}
 .main-card p{line-height:1.6;color:#fff;margin:0 0 3px;font-size:12px}
-
-.btn{
-display:inline-block;
-padding:4px 13px;
-color:#381329;
-background:linear-gradient(135deg,#fff0b1,#d9a638);
-border:1px solid #fff0b1;
-border-radius:12px;
-font-size:12px;
-font-weight:bold;
-text-shadow:none;
-line-height:2;
-text-decoration:none;
-cursor:pointer
-}
+.btn{display:inline-block;padding:4px 13px;color:#381329;background:linear-gradient(135deg,#fff0b1,#d9a638);border:1px solid #fff0b1;border-radius:12px;font-size:12px;font-weight:bold;text-shadow:none;line-height:2;text-decoration:none;cursor:pointer}
 .hidden{display:none!important}
 .section-header{margin:20px 0;line-height:2.2}
 .section-header h2{color:#76501c}
-.back-btn{
-padding:9px 20px;
-color:#381329;
-background:linear-gradient(135deg,#fff0b1,#d9a638);
-border:1px solid #fff0b1;
-border-radius:15px;
-cursor:pointer;
-font-size:14px;
-font-weight:bold
-}
+.back-btn{padding:9px 20px;color:#381329;background:linear-gradient(135deg,#fff0b1,#d9a638);border:1px solid #fff0b1;border-radius:15px;cursor:pointer;font-size:14px;font-weight:bold}
 .scholars-container{display:grid;gap:15px;margin-top:20px}
-
-.scholar-card{
-display:block;
-min-height:115px;
-background-color:#53083f;
-background-image:url('./naqsha-patti.png');
-background-size:100% 100%;
-background-position:center;
-background-repeat:no-repeat;
-border:2px solid #d8b653;
-border-radius:30px;
-padding:30px 25px;
-text-align:center;
-box-shadow:0 5px 16px #0002;
-color:white;
-text-decoration:none;
-overflow:hidden
-}
-.scholar-card h3{
-color:#fff0b4;
-line-height:2.2;
-margin:0 0 8px;
-text-shadow:0 2px 5px #25001d
-}
-.scholar-card a{
-color:#fff0b4;
-font-weight:bold;
-line-height:2.2;
-overflow-wrap:anywhere;
-text-shadow:0 2px 5px #25001d
-}
-
-#references-section{
-background:#fff4d9;
-padding:18px 12px;
-border-radius:30px;
-margin:15px 0
-}
-#references-section .scholar-card{
-border-radius:36px;
-border:2px solid #d8b653;
-}
-
-#references-section .reference-item{
-position:relative;
-isolation:isolate;
-overflow:hidden;
-border:2px solid #d8b653;
-border-radius:36px;
-background:#53083f;
-padding:22px 18px;
-transition:transform .3s ease,filter .3s ease
-}
-
-#references-section .reference-item::after{
-content:"";
-position:absolute;
-z-index:-1;
-inset:6px;
-border-radius:29px;
-background-color:#53083f;
-background-image:url('./naqsha-patti.png');
-background-size:100% 100%;
-background-position:center;
-background-repeat:no-repeat
-}
-
-#references-section .reference-item:hover{
-transform:translateY(-3px);
-filter:brightness(1.16)
-}
-
+.scholar-card{display:block;min-height:115px;background-color:#53083f;background-image:url('./naqsha-patti.png');background-size:100% 100%;background-position:center;background-repeat:no-repeat;border:2px solid #d8b653;border-radius:30px;padding:30px 25px;text-align:center;box-shadow:0 5px 16px #0002;color:white;text-decoration:none;overflow:hidden}
+.scholar-card h3{color:#fff0b4;line-height:2.2;margin:0 0 8px;text-shadow:0 2px 5px #25001d}
+.scholar-card a{color:#fff0b4;font-weight:bold;line-height:2.2;overflow-wrap:anywhere;text-shadow:0 2px 5px #25001d}
+#references-section{background:#fff4d9;padding:18px 12px;border-radius:30px;margin:15px 0}
+#references-section .scholar-card{border-radius:36px;border:2px solid #d8b653}
+#references-section .reference-item{position:relative;isolation:isolate;overflow:hidden;border:2px solid #d8b653;border-radius:36px;background:#53083f;padding:22px 18px;transition:transform .3s ease,filter .3s ease}
+#references-section .reference-item::after{content:"";position:absolute;z-index:-1;inset:6px;border-radius:29px;background-color:#53083f;background-image:url('./naqsha-patti.png');background-size:100% 100%;background-position:center;background-repeat:no-repeat}
+#references-section .reference-item:hover{transform:translateY(-3px);filter:brightness(1.16)}
 .reference-item h3{margin:0 0 12px}
 .reference-item .btn{margin-top:8px}
-
-.site-signature{
-margin:25px auto 0;
-padding:18px 10px;
-border-top:1px solid #d5ad54;
-background:linear-gradient(135deg,#29051e,#4c0b37,#29051e);
-color:#ffe2a0;
-line-height:2.5
-}
+.site-signature{margin:25px auto 0;padding:18px 10px;border-top:1px solid #d5ad54;background:linear-gradient(135deg,#29051e,#4c0b37,#29051e);color:#ffe2a0;line-height:2.5}
 .site-signature .dua-line{font-size:16px;color:#f5d99b}
-.site-signature .owner-name{
-font-size:22px;
-font-weight:700;
-color:#ffdf83;
-text-shadow:0 2px 8px #000
-}
-footer{
-padding:18px 12px;
-background:#fff4d9;
-color:#5a4630;
-line-height:2.2;
-border-top:2px solid #c5a45a
-}
-
+.site-signature .owner-name{font-size:22px;font-weight:700;color:#ffdf83;text-shadow:0 2px 8px #000}
+footer{padding:18px 12px;background:#fff4d9;color:#5a4630;line-height:2.2;border-top:2px solid #c5a45a}
 @media(max-width:500px){
-.header-logo{max-height:230px}
-.site-name{font-size:20px}
-.tagline{font-size:13px}
-main{padding:17px 10px}
-.grid-container{grid-template-columns:1fr;gap:10px;max-width:320px}
+.header-logo{max-height:230px}.site-name{font-size:20px}.tagline{font-size:13px}
+main{padding:17px 10px}.grid-container{grid-template-columns:1fr;gap:10px;max-width:320px}
 .main-card{min-height:90px;padding:3px 9px;border-radius:38px}
-.main-card .icon{font-size:25px}
-.main-card h2{font-size:17px}
-.main-card p{font-size:11px}
-.main-card::after{border-radius:32px}
-.scholar-card{min-height:105px;padding:25px 18px;border-radius:30px}
-.astana-image{width:min(100%,270px)}
-.site-signature .owner-name{font-size:19px}
-.reference-item{padding:20px 12px}
-#references-section .scholar-card{border-radius:36px}
-#references-section .reference-item::after{border-radius:29px}
-.isale-sawab p{font-size:14px}
+.main-card .icon{font-size:25px}.main-card h2{font-size:17px}.main-card p{font-size:11px}
+.main-card::after{border-radius:32px}.scholar-card{min-height:105px;padding:25px 18px;border-radius:30px}
+.astana-image{width:min(100%,270px)}.site-signature .owner-name{font-size:19px}
+.reference-item{padding:20px 12px}#references-section .scholar-card{border-radius:36px}
+#references-section .reference-item::after{border-radius:29px}.isale-sawab p{font-size:14px}
 }
 </style>
 </head>
-
 <body>
 <header class="site-header">
 <img class="header-logo" src="./fekre-islam.png" alt="فکرِ اسلام لوگو">
 <div class="site-name">مرکزِ فیضانِ اسلام</div>
 <p class="tagline">قرآن و سنت کے علمی، روحانی اور اصلاحی بیانات کا مرکز</p>
 </header>
-
 <main id="app">
-
 <div class="quran-mahal">
 <img class="astana-image" src="./astana-new.jpg" alt="آستانہ عالیہ فریدآباد شریف">
 <h2>آستانہ عالیہ فریدآباد شریف</h2>
 <p>علم و فضل کا روحانی مرکز</p>
 </div>
-
 <section class="isale-sawab">
 <h2>ایک مؤدبانہ گزارش</h2>
 <p>اگر آپ کو ہماری یہ کاوش پسند آئے تو براہِ کرم ایک مرتبہ سورۃ الفاتحہ شریف پڑھ کر میرے والدِ محترم کو ایصالِ ثواب فرما دیں۔</p>
 <strong>جزاکم اللہ تعالیٰ احسن الجزاء</strong>
 </section>
-
 <section id="home-section" class="grid-container">
-
 <a href="#video-section" class="main-card" onclick="showVideoSection()">
-<div class="icon">🎥</div>
-<h2>ویڈیو بیانات</h2>
-<p>علماء کرام و مشائخ عظام کے خطابات</p>
-<span class="btn">ویڈیو گیلری کھولیں</span>
+<div class="icon">🎥</div><h2>ویڈیو بیانات</h2>
+<p>علماء کرام و مشائخ عظام کے خطابات</p><span class="btn">ویڈیو گیلری کھولیں</span>
 </a>
-
 <a href="https://fikrehaq.github.io" class="main-card">
-<div class="icon">🎧</div>
-<h2>آڈیو بیانات شریف — فکرِ حق (مرکزی ویب سائٹ)</h2>
-<p>آڈیو بیانات، نعت، منقبت اور کلام سماعت فرمائیں</p>
-<span class="btn">آڈیو گیلری کھولیں</span>
+<div class="icon">🎧</div><h2>آڈیو بیانات شریف — فکرِ حق (مرکزی ویب سائٹ)</h2>
+<p>آڈیو بیانات، نعت، منقبت اور کلام سماعت فرمائیں</p><span class="btn">آڈیو گیلری کھولیں</span>
 </a>
-
 <a href="#references-section" class="main-card" onclick="showReferenceSection()">
-<div class="icon">📚</div>
-<h2>حوالہ جات</h2> 
-< اور حوالہ جاتی بیانات</p>
-< class="btn">حوالہ جات کھولیں</span>
+<div class="icon">📚</div><h2>حوالہ جات</h2>
+<p>علمی تحریریں اور حوالہ جاتی بیانات</p><span class="btn">حوالہ جات کھولیں</span>
 </a>
-  
-  
 <a href="ashaar.html" class="main-card">
-  <div class="icon">📜</div>
-  <h2 style="font-size:23px">سابقہ کلام و اشعار</h2>
-  <p>امام الغیرت مفتی محمد فضل احمد چشتی صاحب مدظلہ العالی</p>
-  <span class="btn">کلام و اشعار کھولیں</span>
+<div class="icon">📜</div>
+<h2 style="font-size:23px">سابقہ کلام و اشعار</h2>
+<p>امام الغیرت مفتی محمد فضل احمد چشتی صاحب مدظلہ العالی</p>
+<span class="btn">کلام و اشعار کھولیں</span>
 </a>
-  
 </section>
-
 <section id="video-section" class="hidden">
-<div class="section-header">
-<button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
-<h2>مشائخ عظام و علماء کرام</h2>
-</div>
+<div class="section-header"><button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button><h2>مشائخ عظام و علماء کرام</h2></div>
 <div id="scholars-list" class="scholars-container"></div>
 </section>
-
 <section id="scholar-videos-section" class="hidden">
-<div class="section-header">
-<button class="back-btn" onclick="showVideoSection()">واپس علماء کی فہرست</button>
-<h2 id="selected-scholar-name"></h2>
-</div>
+<div class="section-header"><button class="back-btn" onclick="showVideoSection()">واپس علماء کی فہرست</button><h2 id="selected-scholar-name"></h2></div>
 <div id="scholar-videos-list" class="scholars-container"></div>
 </section>
-
 <section id="references-section" class="hidden">
-<div class="section-header">
-<button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button>
-<h2>حوالہ جات</h2>
-</div>
-
+<div class="section-header"><button class="back-btn" onclick="showHome()">واپس مرکزی صفحہ</button><h2>حوالہ جات</h2></div>
 <div class="scholars-container">
-
-<a class="scholar-card reference-item" href="tehreek-labbaik.html">
-<h3>تحریک لبیک شریعت کے آئینے میں</h3>
-<span class="btn">ویڈیو حوالہ دیکھیں</span>
-</a>
-
-<a class="scholar-card reference-item" href="engineer-mirza.html">
-<h3>انجینیئر محمد علی مرزا کا علمی محاسبہ</h3>
-<span class="btn">ویڈیو حوالہ دیکھیں</span>
-</a>
-
-<a class="scholar-card reference-item" href="pir-naseer.html">
-<h3>پیر نصیرالدین نصیر</h3>
-<span class="btn">ویڈیو حوالہ دیکھیں</span>
-</a>
-
-<a class="scholar-card reference-item" href="rawafiz.html">
-<h3>ردِ روافض</h3>
-<span class="btn">ویڈیو حوالہ دیکھیں</span>
-</a>
-
+<a class="scholar-card reference-item" href="tehreek-labbaik.html"><h3>تحریک لبیک شریعت کے آئینے میں</h3><span class="btn">ویڈیو حوالہ دیکھیں</span></a>
+<a class="scholar-card reference-item" href="engineer-mirza.html"><h3>انجینیئر محمد علی مرزا کا علمی محاسبہ</h3><span class="btn">ویڈیو حوالہ دیکھیں</span></a>
+<a class="scholar-card reference-item" href="pir-naseer.html"><h3>پیر نصیرالدین نصیر</h3><span class="btn">ویڈیو حوالہ دیکھیں</span></a>
+<a class="scholar-card reference-item" href="rawafiz.html"><h3>ردِ روافض</h3><span class="btn">ویڈیو حوالہ دیکھیں</span></a>
 </div>
 </section>
 </main>
-
-<div class="site-signature">
-<div class="dua-line">آپ کی دعاؤں کا طلبگار بندہ</div>
-<div class="owner-name">حقیر محمد عدنان چشتی</div>
-</div>
-
-<footer>
-<strong>فکرِ اسلام— مرکزِ فیضانِ اسلام</strong>
-<br>
-جملہ حقوق محفوظ ہیں © 2026
-</footer>
-
+<div class="site-signature"><div class="dua-line">آپ کی دعاؤں کا طلبگار بندہ</div><div class="owner-name">حقیر محمد عدنان چشتی</div></div>
+<footer><strong>فکرِ اسلام— مرکزِ فیضانِ اسلام</strong><br>جملہ حقوق محفوظ ہیں © 2026</footer>
 <script src="app.js"></script>
 </body>
 </html>
