@@ -87,6 +87,26 @@
       line-height: 2;
     }
 
+    .search-box {
+      display: block;
+      width: 100%;
+      padding: 12px 15px;
+      margin: 12px 0;
+      border: 1px solid #d8c9ed;
+      border-radius: 10px;
+      background: #faf7ff;
+      color: #49336b;
+      font-family: inherit;
+      font-size: 16px;
+      outline: none;
+      text-align: right;
+    }
+
+    .search-box:focus {
+      border-color: #7655a4;
+      box-shadow: 0 0 0 2px #eee7f8;
+    }
+
     .audio-list {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -153,6 +173,20 @@
       font-size: 13px;
       padding: 18px 8px;
     }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 23px;
+      }
+
+      .audio-list {
+        grid-template-columns: 1fr;
+      }
+
+      .zip-button {
+        font-size: 15px;
+      }
+    }
   </style>
 </head>
 
@@ -172,7 +206,7 @@
     <h2>کلام و اشعار کا مجموعہ</h2>
     <p>
       سابقہ کلام و اشعار کی آڈیو فائلیں یہاں ملاحظہ فرمائیں۔
-      ہر عنوان کے نیچے ڈاؤن لوڈ کا بٹن موجود ہے۔
+      مطلوبہ کلام تلاش کریں اور ڈاؤن لوڈ کریں۔
     </p>
   </section>
 
@@ -194,7 +228,15 @@
   </section>
 
   <section class="audio-section">
-    <h2>انفرادی کلام و اشعار کی فائلیں</h2>
+    <h2>انفرادی کلام و اشعار</h2>
+
+    <input
+      type="search"
+      id="searchBox"
+      class="search-box"
+      placeholder="کلام کا نام لکھ کر تلاش کریں..."
+      aria-label="کلام تلاش کریں"
+    >
 
     <div id="status" class="status">
       آڈیو فائلوں کی فہرست حاصل کی جا رہی ہے، براہِ کرم انتظار کریں۔
@@ -221,6 +263,9 @@
 
   const audioList = document.getElementById("audioList");
   const statusBox = document.getElementById("status");
+  const searchBox = document.getElementById("searchBox");
+
+  let allAudioFiles = [];
 
   function getTitle(filename) {
     return decodeURIComponent(filename)
@@ -228,6 +273,46 @@
       .replace(/[_-]+/g, " ")
       .replace(/\s+/g, " ")
       .trim();
+  }
+
+  function renderAudioFiles(files) {
+    audioList.innerHTML = "";
+
+    if (files.length === 0) {
+      statusBox.textContent =
+        "اس نام سے کوئی کلام نہیں ملا۔";
+      return;
+    }
+
+    statusBox.textContent =
+      "تلاش کے نتائج: " + files.length + " کلام";
+
+    files.forEach(file => {
+      const item = document.createElement("div");
+      item.className = "audio-item";
+
+      const title = document.createElement("div");
+      title.className = "audio-title";
+      title.textContent = getTitle(file.name);
+
+      const button = document.createElement("a");
+      button.className = "download-button";
+      button.textContent = "آڈیو ڈاؤن لوڈ کریں";
+
+      button.href =
+        "https://archive.org/download/" +
+        identifier + "/" +
+        file.name.split("/").map(encodeURIComponent).join("/");
+
+      button.target = "_blank";
+      button.rel = "noopener";
+      button.setAttribute("download", "");
+
+      item.appendChild(title);
+      item.appendChild(button);
+
+      audioList.appendChild(item);
+    });
   }
 
   async function loadAudioFiles() {
@@ -240,7 +325,7 @@
 
       const data = await response.json();
 
-      const files = (data.files || [])
+      allAudioFiles = (data.files || [])
         .filter(file =>
           file.name &&
           file.name.toLowerCase().endsWith(".mp3")
@@ -252,50 +337,34 @@
           })
         );
 
-      audioList.innerHTML = "";
-
-      if (files.length === 0) {
+      if (allAudioFiles.length === 0) {
         statusBox.textContent =
           "اس مجموعے میں فی الحال کوئی MP3 فائل نہیں ملی۔";
         return;
       }
 
-      statusBox.textContent =
-        "کل " + files.length + " آڈیو فائلیں موجود ہیں۔";
-
-      files.forEach(file => {
-        const item = document.createElement("div");
-        item.className = "audio-item";
-
-        const title = document.createElement("div");
-        title.className = "audio-title";
-        title.textContent = getTitle(file.name);
-
-        const button = document.createElement("a");
-        button.className = "download-button";
-        button.textContent = "آڈیو ڈاؤن لوڈ کریں";
-
-        button.href =
-          "https://archive.org/download/" +
-          identifier + "/" +
-          encodeURIComponent(file.name).replace(/%2F/g, "/");
-
-        button.setAttribute("download", "");
-
-        button.target = "_blank";
-        button.rel = "noopener";
-
-        item.appendChild(title);
-        item.appendChild(button);
-
-        audioList.appendChild(item);
-      });
+      renderAudioFiles(allAudioFiles);
 
     } catch (error) {
       statusBox.textContent =
         "فہرست لوڈ نہیں ہو سکی۔ انٹرنیٹ کنکشن چیک کریں یا کچھ دیر بعد دوبارہ کوشش کریں۔";
     }
   }
+
+  searchBox.addEventListener("input", function () {
+    const query = this.value.trim().toLowerCase();
+
+    if (!query) {
+      renderAudioFiles(allAudioFiles);
+      return;
+    }
+
+    const results = allAudioFiles.filter(file =>
+      getTitle(file.name).toLowerCase().includes(query)
+    );
+
+    renderAudioFiles(results);
+  });
 
   loadAudioFiles();
 </script>
