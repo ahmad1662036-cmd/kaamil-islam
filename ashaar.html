@@ -16,222 +16,289 @@
 
     body {
       margin: 0;
-      padding: 0;
-      background: #f7f4fc;
-      color: #302344;
+      background: #f8f6fc;
+      color: #342746;
       font-family: 'Noto Nastaliq Urdu', serif;
     }
 
-    .header {
+    header {
       background: linear-gradient(135deg, #60458b, #9274b8);
       color: white;
       text-align: center;
-      padding: 25px 15px;
+      padding: 22px 12px;
       border-bottom: 4px solid #d9c4f3;
     }
 
-    .header h1 {
-      font-size: 27px;
+    header h1 {
+      font-size: 25px;
       margin: 0 0 8px;
     }
 
-    .header p {
-      font-size: 16px;
-      margin: 0;
+    header p {
+      font-size: 15px;
       line-height: 2;
+      margin: 0;
     }
 
     .container {
-      width: 92%;
+      width: 94%;
       max-width: 850px;
-      margin: 22px auto;
+      margin: 20px auto;
     }
 
-    .card {
+    .intro,
+    .zip-card,
+    .audio-section {
       background: white;
-      border: 1px solid #e4d8f5;
-      border-radius: 14px;
-      padding: 17px;
+      border: 1px solid #e6dcf2;
+      border-radius: 13px;
+      padding: 15px;
       margin-bottom: 16px;
-      box-shadow: 0 3px 12px rgba(75, 48, 110, 0.07);
-      text-align: center;
+      box-shadow: 0 3px 10px rgba(70, 45, 100, 0.05);
     }
 
-    .card h2 {
+    h2 {
       color: #60458b;
-      font-size: 20px;
+      font-size: 19px;
+      text-align: center;
       margin: 0 0 10px;
     }
 
-    .card p {
-      font-size: 15px;
+    .intro p,
+    .zip-card p {
+      text-align: center;
+      font-size: 14px;
       line-height: 2;
       margin: 5px 0;
     }
 
-    .btn {
+    .zip-button {
       display: block;
-      width: 100%;
-      max-width: 450px;
+      max-width: 430px;
       margin: 12px auto 0;
-      padding: 11px 14px;
+      padding: 10px 12px;
       border-radius: 10px;
-      text-decoration: none;
-      font-size: 17px;
-      font-weight: bold;
-      line-height: 2;
-      transition: 0.2s;
-    }
-
-    .folder-btn {
-      background: #eee7ff;
-      color: #51358a;
-      border: 1px solid #cbb8f2;
-    }
-
-    .zip-btn {
       background: #60458b;
       color: white;
-      border: 1px solid #60458b;
-    }
-
-    .back-btn {
-      background: #f4f0fa;
-      color: #60458b;
-      border: 1px solid #d8c9ed;
-    }
-
-    .btn:hover {
-      opacity: 0.85;
-    }
-
-    .drive-box {
-      background: white;
-      border: 1px solid #e4d8f5;
-      border-radius: 14px;
-      padding: 10px;
-      margin-top: 18px;
-      overflow: hidden;
-    }
-
-    .drive-box h2 {
       text-align: center;
-      color: #60458b;
-      font-size: 19px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      line-height: 2;
     }
 
-    .drive-list {
-      width: 100%;
-      height: 520px;
-      border: 0;
+    .audio-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 9px;
+      margin-top: 14px;
+    }
+
+    .audio-item {
+      background: #f1eafa;
+      border: 1px solid #dfd0f1;
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .audio-title {
+      font-size: 14px;
+      line-height: 1.9;
+      color: #49336b;
+      overflow-wrap: anywhere;
+    }
+
+    .download-button {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: #7655a4;
+      color: white;
       border-radius: 8px;
+      padding: 6px 9px;
+      font-size: 14px;
+      line-height: 2;
     }
 
-    .note {
-      color: #6d607c;
-      font-size: 13px !important;
-      margin-top: 10px !important;
+    .status {
+      text-align: center;
+      color: #6e5b83;
+      font-size: 14px;
+      line-height: 2;
+      padding: 12px 5px;
+    }
+
+    .back-button {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      color: #60458b;
+      background: #eee7f8;
+      border: 1px solid #d8c9ed;
+      border-radius: 10px;
+      padding: 9px;
+      margin: 15px auto;
+      max-width: 430px;
+      font-size: 15px;
     }
 
     footer {
       text-align: center;
-      padding: 20px 10px;
-      color: #756888;
+      color: #796b88;
       font-size: 13px;
-    }
-
-    @media (max-width: 600px) {
-      .header h1 {
-        font-size: 23px;
-      }
-
-      .drive-list {
-        height: 430px;
-      }
-
-      .btn {
-        font-size: 15px;
-      }
+      padding: 18px 8px;
     }
   </style>
 </head>
 
 <body>
 
-  <header class="header">
-    <h1>سابقہ کلام و اشعار</h1>
+<header>
+  <h1>سابقہ کلام و اشعار</h1>
+  <p>
+    امام الغیرت مفتی محمد فضل احمد چشتی صاحب
+    مدظلہ العالی
+  </p>
+</header>
+
+<main class="container">
+
+  <section class="intro">
+    <h2>کلام و اشعار کا مجموعہ</h2>
     <p>
-      امام الغیرت مفتی محمد فضل احمد چشتی صاحب
-      مدظلہ العالی
+      سابقہ کلام و اشعار کی آڈیو فائلیں یہاں ملاحظہ فرمائیں۔
+      ہر عنوان کے نیچے ڈاؤن لوڈ کا بٹن موجود ہے۔
     </p>
-  </header>
+  </section>
 
-  <main class="container">
+  <section class="zip-card">
+    <h2>مکمل اشعار کی ZIP فائل</h2>
+    <p>
+      تمام اشعار ایک ہی فائل میں حاصل کرنے کے لیے
+      نیچے دیے گئے بٹن کو دبائیں۔
+    </p>
 
-    <section class="card">
-      <h2>کلام و اشعار کا مجموعہ</h2>
-      <p>
-        یہاں سابقہ کلام و اشعار کی فہرست ملاحظہ فرمائیں۔
-        اپنی مطلوبہ فائل کھول کر ڈاؤن لوڈ کر سکتے ہیں۔
-      </p>
-
-      <a
-        class="btn folder-btn"
-        href="https://drive.google.com/drive/folders/1wY8td1XwC9EXPzb9KhgO8sS0GrW5j1lJ"
-        target="_blank"
-        rel="noopener"
-      >
-        کلام و اشعار کا فولڈر کھولیں
-      </a>
-    </section>
-
-    <section class="card">
-      <h2>مکمل اشعار کی ZIP فائل</h2>
-      <p>
-        اگر آپ تمام اشعار ایک ہی فائل میں ڈاؤن لوڈ کرنا چاہتے ہیں
-        تو نیچے دیے گئے بٹن کو دبائیں۔
-      </p>
-
-      <a
-        class="btn zip-btn"
-        href="https://drive.google.com/uc?export=download&id=1fc5M50_-JqRpIpLsPWAY4V5tYOetko5H"
-        target="_blank"
-        rel="noopener"
-      >
-        مکمل اشعار کی ZIP فائل ڈاؤن لوڈ کریں
-      </a>
-
-      <p class="note">
-        ZIP فائل ڈاؤن لوڈ ہونے کے بعد اسے موبائل میں Extract
-        کرکے اس کے اندر موجود فائلیں استعمال کی جا سکتی ہیں۔
-      </p>
-    </section>
-
-    <section class="drive-box">
-      <h2>اشعار کی فہرست</h2>
-
-      <iframe
-        class="drive-list"
-        src="https://drive.google.com/embeddedfolderview?id=1wY8td1XwC9EXPzb9KhgO8sS0GrW5j1lJ#list"
-        title="کلام و اشعار کی فہرست"
-        loading="lazy">
-      </iframe>
-
-      <p class="note" style="text-align:center;">
-        اگر یہاں فہرست نظر نہ آئے تو اوپر موجود
-        "کلام و اشعار کا فولڈر کھولیں" بٹن استعمال کریں۔
-      </p>
-    </section>
-
-    <a class="btn back-btn" href="index.html">
-      واپس مرکزی صفحے پر جائیں
+    <a
+      class="zip-button"
+      href="https://drive.google.com/uc?export=download&id=1fc5M50_-JqRpIpLsPWAY4V5tYOetko5H"
+      target="_blank"
+      rel="noopener"
+    >
+      مکمل اشعار کی ZIP فائل ڈاؤن لوڈ کریں
     </a>
+  </section>
 
-  </main>
+  <section class="audio-section">
+    <h2>انفرادی کلام و اشعار کی فائلیں</h2>
 
-  <footer>
-    فکرِ اسلام | مرکزِ فیضانِ چشتیہ 
-  </footer>
+    <div id="status" class="status">
+      آڈیو فائلوں کی فہرست حاصل کی جا رہی ہے، براہِ کرم انتظار کریں۔
+    </div>
+
+    <div id="audioList" class="audio-list"></div>
+  </section>
+
+  <a class="back-button" href="index.html">
+    واپس مرکزی صفحے پر جائیں
+  </a>
+
+</main>
+
+<footer>
+  فکرِ اسلام | مرکزِ فیضانِ اسلام
+</footer>
+
+<script>
+  const identifier = "mufti-muhammad-fazal-ahmad-chishti-sahib";
+
+  const metadataURL =
+    "https://archive.org/metadata/" + identifier;
+
+  const audioList = document.getElementById("audioList");
+  const statusBox = document.getElementById("status");
+
+  function getTitle(filename) {
+    return decodeURIComponent(filename)
+      .replace(/\.mp3$/i, "")
+      .replace(/[_-]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  async function loadAudioFiles() {
+    try {
+      const response = await fetch(metadataURL);
+
+      if (!response.ok) {
+        throw new Error("فہرست حاصل نہیں ہو سکی");
+      }
+
+      const data = await response.json();
+
+      const files = (data.files || [])
+        .filter(file =>
+          file.name &&
+          file.name.toLowerCase().endsWith(".mp3")
+        )
+        .sort((a, b) =>
+          a.name.localeCompare(b.name, undefined, {
+            numeric: true,
+            sensitivity: "base"
+          })
+        );
+
+      audioList.innerHTML = "";
+
+      if (files.length === 0) {
+        statusBox.textContent =
+          "اس مجموعے میں فی الحال کوئی MP3 فائل نہیں ملی۔";
+        return;
+      }
+
+      statusBox.textContent =
+        "کل " + files.length + " آڈیو فائلیں موجود ہیں۔";
+
+      files.forEach(file => {
+        const item = document.createElement("div");
+        item.className = "audio-item";
+
+        const title = document.createElement("div");
+        title.className = "audio-title";
+        title.textContent = getTitle(file.name);
+
+        const button = document.createElement("a");
+        button.className = "download-button";
+        button.textContent = "آڈیو ڈاؤن لوڈ کریں";
+
+        button.href =
+          "https://archive.org/download/" +
+          identifier + "/" +
+          encodeURIComponent(file.name).replace(/%2F/g, "/");
+
+        button.setAttribute("download", "");
+
+        button.target = "_blank";
+        button.rel = "noopener";
+
+        item.appendChild(title);
+        item.appendChild(button);
+
+        audioList.appendChild(item);
+      });
+
+    } catch (error) {
+      statusBox.textContent =
+        "فہرست لوڈ نہیں ہو سکی۔ انٹرنیٹ کنکشن چیک کریں یا کچھ دیر بعد دوبارہ کوشش کریں۔";
+    }
+  }
+
+  loadAudioFiles();
+</script>
 
 </body>
 </html>
